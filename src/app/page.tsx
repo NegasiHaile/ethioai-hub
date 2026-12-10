@@ -1,19 +1,13 @@
-import Projects from "@/components/projects";
+import Explorer from "@/components/Explorer";
+import { resources } from "@/lib/data";
+import { homeJsonLd, jsonLdString } from "@/lib/seo";
 
 export default function Home() {
+  const years = [...new Set(resources.map((r) => r.year).filter((y): y is number => !!y))].sort((a, b) => b - a);
   return (
-    <div className="w-full sm:w-[90%] md:w-[85] lg:w-[80%] xl:w-[65%] p-5 space-y-5 font-[family-name:var(--font-geist-sans)]">
-      <div className="w-full pb-2 border-b text-start">
-        <p className="w-full font-bold text-3xl">
-          Todo
-        </p>
-        <p className="mt-6 opacity-70">
-          Explore Ethiopic machine learning related models and datasets for various Ethiopian languages.
-        </p>
-      </div>
-
-      {/* Projects */}
-      <Projects />
+    <div className="mx-auto max-w-[88rem] px-4 pb-20 pt-8 sm:px-6">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(homeJsonLd(resources)) }} />
+      <Explorer resources={resources} years={years} />
     </div>
   );
 }

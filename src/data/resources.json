@@ -1,0 +1,5926 @@
+[
+  {
+    "id": "horn-asr",
+    "name": "HornASR (Horn of Africa ASR Benchmark)",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Test-only speech recognition benchmark for Amharic, Afaan Oromo, Somali and Tigrinya: 4,000 spontaneous interview-style utterances with native-speaker post-edited transcripts.",
+    "description": "Published by Lesan AI on Hugging Face (May 2026) as the 'Horn of Africa ASR Benchmark'. Each language has 1,000 test utterances (16 kHz mono WAV) drawn from public interview material, with transcripts post-edited and QC-validated by native speakers, plus gender, dialect (e.g. Gojam/Gonder/Shewa/Wollo Amharic; Eastern/Southern/West-Central Oromo) and domain labels. It is deliberately evaluation-only, for single-language, multilingual and zero-shot ASR benchmarking on noisy conversational speech. The accompanying paper is listed as under review.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Evaluation"
+    ],
+    "domains": [
+      "News",
+      "General"
+    ],
+    "organization": "Lesan AI",
+    "year": 2026,
+    "date": "2026-05-07",
+    "license": "CC-BY-SA-4.0",
+    "size": "4,000 utterances / 15.44 hours / 975 speakers",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/LesanAI/Horn-ASR",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Lesan AI",
+        "url": "https://lesan.ai",
+        "kind": "website"
+      }
+    ],
+    "hf_id": "datasets/LesanAI/Horn-ASR",
+    "metrics": {
+      "downloads": 620,
+      "likes": 2
+    }
+  },
+  {
+    "id": "hornmt",
+    "name": "HornMT",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Multi-way parallel machine translation benchmark for languages of the Horn of Africa: Afar, Amharic, English, Afaan Oromo, Somali and Tigrinya.",
+    "description": "Human-translated news snippets aligned across six languages, each annotated with scope (global/local), one of 12 news categories, source URL and date. Released as plain-text files per language plus JSON/XLSX with metadata. Built by Lesan AI with professional translators to accelerate MT research and production systems for Horn of Africa languages.",
+    "languages": [
+      "Afar",
+      "Amharic",
+      "English",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Evaluation"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "Asmelash Teka Hadgu",
+      "Gebrekirstos G. Gebremeskel",
+      "Abel Aregawi"
+    ],
+    "organization": "Lesan AI",
+    "year": 2021,
+    "license": "CC-BY-4.0",
+    "size": "2,030 news snippets x 6 languages",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/asmelashteka/HornMT",
+        "kind": "github"
+      },
+      {
+        "label": "Lesan benchmark page",
+        "url": "https://lesan.ai/benchmark",
+        "kind": "website"
+      }
+    ],
+    "github_repo": "asmelashteka/HornMT",
+    "metrics": {
+      "stars": 50
+    }
+  },
+  {
+    "id": "afro-chest-x-ray",
+    "name": "Afro Chest X-ray",
+    "type": "dataset",
+    "featured": true,
+    "summary": "LacunaFund-supported project to build a labeled chest X-ray dataset for multiple cardio-respiratory diseases collected in Ethiopian hospitals.",
+    "description": "A collaboration between Addis Ababa University, Tikur Anbessa Specialized Hospital, Ayder Referral Hospital, Menelik II Comprehensive Specialized Hospital, Kotebe General Hospital and Lesan AI. Aims to support research on selection bias, interpretable image classifiers and radiology-report information extraction for African populations. The project page states the data will be published as open source; no public download was found as of Dec 2026 (repository license MIT applies to the repo, not data).",
+    "languages": [],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Medical Imaging",
+      "Image Classification"
+    ],
+    "domains": [
+      "Health"
+    ],
+    "organization": "Lesan AI / Addis Ababa University",
+    "year": 2022,
+    "links": [
+      {
+        "label": "Project page",
+        "url": "https://asmelashteka.github.io/Afro-Chest-X-ray/",
+        "kind": "website"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/asmelashteka/Afro-Chest-X-ray",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "asmelashteka/Afro-Chest-X-ray",
+    "metrics": {
+      "stars": 3
+    }
+  },
+  {
+    "id": "age-amharic-geez-english",
+    "name": "AGE: Amharic, Ge'ez and English Parallel Dataset",
+    "type": "dataset",
+    "featured": true,
+    "summary": "Open three-way parallel corpus aligning Amharic, Ge'ez and English sentences, with 1,000 new Ge'ez-centred sentences from news and novels, for low-resource MT.",
+    "description": "Presented at LoResMT 2024 (ACL). Distributed in CSV and JSON with amh/gez/eng columns; the Book of Jubilees is included in Ge'ez and English only. Baseline multilingual-PLM models reach BLEU 12.29 (en->gez), 30.66 (gez->en), 9.39 (am->gez) and 12.29 (gez->am).",
+    "languages": [
+      "Amharic",
+      "Ge'ez",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "domains": [
+      "Religion",
+      "News",
+      "Literature"
+    ],
+    "authors": [
+      "Henok Biadglign Ademtew",
+      "Mikiyas Girma Birbo"
+    ],
+    "year": 2024,
+    "date": "2024-09-20",
+    "license": "CC (variant unspecified on HF)",
+    "size": "10K-100K sentence triples",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Henok/age_dataset",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (LoResMT 2024)",
+        "url": "https://aclanthology.org/2024.loresmt-1.14",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/Henok/age_dataset",
+    "metrics": {
+      "downloads": 72,
+      "likes": 2
+    }
+  },
+  {
+    "id": "llama-2-amharic",
+    "name": "Llama-2-Amharic (iocuydi/llama-2-amharic-3784m)",
+    "type": "model",
+    "featured": true,
+    "summary": "Llama 2 7B adapted to Amharic by continued pretraining on 3.784 billion Amharic tokens with an extended tokenizer; one of the first open Amharic LLMs.",
+    "description": "Released with the paper 'Amharic LLaMA and LLaVA: Multimodal LLMs for Low Resource Languages' (Andersland, 2024). Pretraining data mixes real and machine-translated (synthetic) Amharic text; the repo also provides fine-tuning and inference code, translated instruction datasets (Alpaca, Dolly, OASST1) and an Amharic LLaVA vision-language model. It served as the base model for Walia-LLM.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Text Generation"
+    ],
+    "authors": [
+      "Michael Andersland"
+    ],
+    "year": 2023,
+    "date": "2023-12-18",
+    "license": "Llama 2 Community License",
+    "size": "7B params; 3.784B pretraining tokens",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/iocuydi/llama-2-amharic-3784m",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/iocuydi/amharic-llama-llava",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2403.06354",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/iocuydi/llama-2-amharic-3784m",
+    "github_repo": "iocuydi/amharic-llama-llava",
+    "metrics": {
+      "downloads": 3,
+      "likes": 18,
+      "stars": 26
+    }
+  },
+  {
+    "id": "amh-quad",
+    "name": "Amh-QuAD (AmQA)",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "First public Amharic extractive question answering dataset: 2,628 crowdsourced question-answer pairs over 378 Amharic Wikipedia articles.",
+    "description": "Published as 'Low Resource Question Answering: An Amharic Benchmarking Dataset' at the RAIL workshop (LREC-COLING 2024); earlier preprint titled 'AmQA'. Questions were annotated with the Haystack tool on Amharic Wikipedia contexts in SQuAD format. A fine-tuned XLM-R reader reaches F1 80.3 (retriever-reader) and 81.34 (reading comprehension).",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Question Answering",
+      "Reading Comprehension"
+    ],
+    "domains": [
+      "Wikipedia"
+    ],
+    "authors": [
+      "Tilahun Abedissa Taffa",
+      "Ricardo Usbeck",
+      "Yaregal Assabie"
+    ],
+    "organization": "University of Hamburg (Semantic Systems)",
+    "year": 2024,
+    "license": "MIT",
+    "size": "2,628 QA pairs (1,728 train / 600 dev / 300 test)",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/semantic-systems/amharic-qa",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (RAIL 2024)",
+        "url": "https://aclanthology.org/2024.rail-1.14",
+        "kind": "paper"
+      },
+      {
+        "label": "arXiv (AmQA)",
+        "url": "https://arxiv.org/abs/2303.03290",
+        "kind": "paper"
+      },
+      {
+        "label": "Hugging Face (prompt format)",
+        "url": "https://huggingface.co/datasets/Henok/amharic-qa",
+        "kind": "huggingface"
+      }
+    ],
+    "github_repo": "semantic-systems/amharic-qa",
+    "metrics": {
+      "stars": 16
+    }
+  },
+  {
+    "id": "amharic-llava",
+    "name": "Amharic LLaVA",
+    "type": "model",
+    "featured": false,
+    "summary": "Vision-language model combining Llama-2-Amharic with a CLIP encoder, trained on translated visual instruction data to answer questions about images in Amharic.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "multimodal",
+    "tasks": [
+      "Text Generation",
+      "Instruction Tuning"
+    ],
+    "authors": [
+      "Michael Andersland"
+    ],
+    "year": 2024,
+    "date": "2024-03-11",
+    "license": "Llama 2 Community License",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/iocuydi/amharic-llava",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/iocuydi/amharic-llama-llava",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2403.06354",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/iocuydi/amharic-llava",
+    "github_repo": "iocuydi/amharic-llama-llava",
+    "metrics": {
+      "likes": 5,
+      "stars": 26
+    }
+  },
+  {
+    "id": "amharic-llama-instruction-data",
+    "name": "Amharic LLaMA instruction & pretraining datasets",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Machine-translated Amharic versions of Alpaca, Dolly-15k, OASST1 and visual-instruction data, plus a synthetic RedPajama-derived pretraining set, released with Amharic LLaMA/LLaVA.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning",
+      "Language Modeling"
+    ],
+    "authors": [
+      "Michael Andersland"
+    ],
+    "year": 2024,
+    "date": "2024-03-10",
+    "license": "Apache-2.0 / CC-BY-SA-3.0 (per dataset)",
+    "links": [
+      {
+        "label": "Amharic Alpaca",
+        "url": "https://huggingface.co/datasets/iocuydi/amharic-alpaca",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Amharic Dolly-15k",
+        "url": "https://huggingface.co/datasets/iocuydi/amharic-dolly-15k",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Amharic OASST1 (pruned)",
+        "url": "https://huggingface.co/datasets/iocuydi/amharic-OASST1-pruned",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Amharic RedPajama synthetic",
+        "url": "https://huggingface.co/datasets/iocuydi/amharic-redpajama-synthetic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2403.06354",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/iocuydi/amharic-alpaca",
+    "github_repo": "iocuydi/amharic-llama-llava",
+    "metrics": {
+      "downloads": 42,
+      "likes": 1,
+      "stars": 26
+    }
+  },
+  {
+    "id": "ethiollm",
+    "name": "EthioLLM",
+    "type": "model",
+    "featured": true,
+    "summary": "Family of multilingual encoder (XLM-R based) and encoder-decoder (mT5 based) models for Amharic, Ge'ez, Afaan Oromo, Somali, Tigrinya and English, in small/base/large sizes.",
+    "description": "Introduced in 'EthioLLM: Multilingual Large Language Models for Ethiopian Languages with Task Evaluation' (LREC-COLING 2024). The release includes the pretraining corpus, task-specific fine-tuned models and the Ethiobenchmark downstream datasets, evaluated on five tasks (e.g. NER, POS, sentiment, hate speech, news classification, MT).",
+    "languages": [
+      "Amharic",
+      "Ge'ez",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Fill-Mask"
+    ],
+    "authors": [
+      "Atnafu Lambebo Tonja",
+      "Israel Abebe Azime",
+      "Tadesse Destaw Belay",
+      "Mesay Gemeda Yigezu",
+      "et al."
+    ],
+    "organization": "EthioNLP",
+    "year": 2024,
+    "license": "MIT",
+    "size": "small / base / large variants (70K and 250K vocab)",
+    "links": [
+      {
+        "label": "Hugging Face (large, 70K vocab)",
+        "url": "https://huggingface.co/EthioNLP/EthioLLM-l-70K",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (large, 250K vocab)",
+        "url": "https://huggingface.co/EthioNLP/EthioLLM-l-250K",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (LREC-COLING 2024)",
+        "url": "https://aclanthology.org/2024.lrec-main.561",
+        "kind": "paper"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2403.13737",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/EthioNLP/EthioLLM-l-70K",
+    "metrics": {
+      "downloads": 73,
+      "likes": 2
+    }
+  },
+  {
+    "id": "ethiobenchmark",
+    "name": "Ethiobenchmark (EthioSenti, EthioHate, EthioPOS)",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Downstream evaluation suite released with EthioLLM for Ethiopian languages, covering sentiment analysis, hate speech detection and part-of-speech tagging among other tasks.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya",
+      "Ge'ez"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Sentiment Analysis",
+      "Hate Speech Detection",
+      "Part-of-Speech Tagging",
+      "Evaluation"
+    ],
+    "organization": "EthioNLP",
+    "year": 2024,
+    "date": "2024-03-11",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "EthioSenti",
+        "url": "https://huggingface.co/datasets/EthioNLP/EthioSenti",
+        "kind": "huggingface"
+      },
+      {
+        "label": "EthioHate",
+        "url": "https://huggingface.co/datasets/EthioNLP/EthioHate",
+        "kind": "huggingface"
+      },
+      {
+        "label": "EthioPOS",
+        "url": "https://huggingface.co/datasets/EthioNLP/EthioPOS",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2024.lrec-main.561",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/EthioNLP/EthioSenti",
+    "metrics": {
+      "downloads": 50
+    }
+  },
+  {
+    "id": "walia-llm",
+    "name": "Walia-LLM",
+    "type": "model",
+    "featured": true,
+    "summary": "Amharic LLaMA-2 fine-tuned on a large Amharic instruction dataset built from existing task datasets (sentiment, MT, QA, summarization, etc.) plus generative data.",
+    "description": "'Walia-LLM: Enhancing Amharic-LLaMA by Integrating Task-Specific and Generative Datasets' (Findings of EMNLP 2024). Starting from Llama-2-Amharic, the authors convert task datasets to instruction prompts and fine-tune several variants (task-only, MT-only, all data), releasing models, data and evaluation outputs.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning",
+      "Text Generation"
+    ],
+    "authors": [
+      "Israel Abebe Azime",
+      "Atnafu Lambebo Tonja",
+      "et al."
+    ],
+    "organization": "EthioNLP",
+    "year": 2024,
+    "date": "2024-01-26",
+    "size": "7B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/EthioNLP/Amharic-LLAMA-all-data",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (Findings of EMNLP 2024)",
+        "url": "https://aclanthology.org/2024.findings-emnlp.25",
+        "kind": "paper"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2402.08015",
+        "kind": "paper"
+      },
+      {
+        "label": "Data pipeline (GitHub)",
+        "url": "https://github.com/EthioNLP/afri-sft-data",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "models/EthioNLP/Amharic-LLAMA-all-data",
+    "github_repo": "EthioNLP/afri-sft-data",
+    "metrics": {
+      "likes": 2,
+      "stars": 6
+    }
+  },
+  {
+    "id": "walia-instruction-dataset",
+    "name": "Walia Amharic Instruction Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Amharic supervised fine-tuning dataset built by converting existing Amharic NLP task datasets (classification, MT, QA, summarization, etc.) into instruction-response prompts.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning"
+    ],
+    "organization": "EthioNLP",
+    "year": 2024,
+    "date": "2024-03-13",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/EthioNLP/Amharic_Instruction_dataset",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (MT subset)",
+        "url": "https://huggingface.co/datasets/EthioNLP/Amharic_LLAMA_MT",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/EthioNLP/afri-sft-data",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2024.findings-emnlp.25",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/EthioNLP/Amharic_Instruction_dataset",
+    "github_repo": "EthioNLP/afri-sft-data",
+    "metrics": {
+      "downloads": 169,
+      "likes": 8,
+      "stars": 6
+    }
+  },
+  {
+    "id": "ethiomt",
+    "name": "EthioMT",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Parallel corpus pairing English with 15 low-resource Ethiopian languages, plus occupational gender-bias MT test sets for Amharic, Tigrinya and Afaan Oromo.",
+    "description": "Described in 'EthioMT: Parallel Corpus for Low-resource Ethiopian Languages' (arXiv 2403.19365). The Hugging Face repo currently exposes gender-bias test files (English-Amharic/Oromo/Tigrinya) and an Amharic-English subset; check the paper for the full language list.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "authors": [
+      "Atnafu Lambebo Tonja",
+      "Olga Kolesnikova",
+      "Alexander Gelbukh",
+      "Jugal Kalita"
+    ],
+    "year": 2024,
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Walelign/EthioMT",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2403.19365",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/Walelign/EthioMT",
+    "metrics": {
+      "downloads": 45,
+      "likes": 2
+    }
+  },
+  {
+    "id": "roberta-base-amharic",
+    "name": "RoBERTa / BERT Amharic models (rasyosef)",
+    "type": "model",
+    "featured": false,
+    "summary": "Monolingual Amharic RoBERTa-base and BERT (mini/small/medium) encoders pretrained from scratch, widely used as Amharic baselines for classification, NER and retrieval.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask",
+      "Language Modeling"
+    ],
+    "authors": [
+      "Yosef Worku Alemneh"
+    ],
+    "year": 2024,
+    "date": "2024-12-25",
+    "size": "RoBERTa-base ~110M params; BERT-medium etc.",
+    "links": [
+      {
+        "label": "roberta-base-amharic",
+        "url": "https://huggingface.co/rasyosef/roberta-base-amharic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "bert-medium-amharic",
+        "url": "https://huggingface.co/rasyosef/bert-medium-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/rasyosef/roberta-base-amharic",
+    "metrics": {
+      "downloads": 945
+    }
+  },
+  {
+    "id": "roberta-amharic-text-embedding",
+    "name": "Amharic text embedding models (RoBERTa-Amharic-Embd)",
+    "type": "model",
+    "featured": false,
+    "summary": "Sentence-embedding models for Amharic passage retrieval and semantic search, fine-tuned from Amharic RoBERTa/BERT encoders; released with an ACL 2025 Findings paper.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Sentence Embeddings",
+      "Information Retrieval"
+    ],
+    "authors": [
+      "Kidist Amde Mekonnen",
+      "Yosef Worku Alemneh",
+      "Maarten de Rijke"
+    ],
+    "year": 2025,
+    "date": "2025-01-04",
+    "license": "Apache-2.0",
+    "size": "base / medium variants",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/rasyosef/roberta-amharic-text-embedding-base",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (Findings of ACL 2025)",
+        "url": "https://aclanthology.org/2025.findings-acl.543/",
+        "kind": "paper"
+      },
+      {
+        "label": "GitHub (benchmarks)",
+        "url": "https://github.com/kidist-amde/amharic-ir-benchmarks",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "models/rasyosef/roberta-amharic-text-embedding-base",
+    "github_repo": "kidist-amde/amharic-ir-benchmarks",
+    "metrics": {
+      "downloads": 304,
+      "stars": 21
+    }
+  },
+  {
+    "id": "llama-3-2-amharic",
+    "name": "Llama-3.2-Amharic (1B / 400M)",
+    "type": "model",
+    "featured": false,
+    "summary": "Small Llama-3.2-architecture language models pretrained on Amharic text, with instruction-tuned variants, suitable for lightweight Amharic text generation.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Text Generation",
+      "Instruction Tuning"
+    ],
+    "authors": [
+      "Yosef Worku Alemneh"
+    ],
+    "year": 2024,
+    "date": "2024-11-04",
+    "size": "1B and 400M params",
+    "links": [
+      {
+        "label": "Llama-3.2-1B-Amharic",
+        "url": "https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Llama-3.2-1B-Amharic-Instruct",
+        "url": "https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Llama-3.2-400M-Amharic",
+        "url": "https://huggingface.co/rasyosef/Llama-3.2-400M-Amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/rasyosef/Llama-3.2-1B-Amharic",
+    "metrics": {
+      "downloads": 521
+    }
+  },
+  {
+    "id": "am-roberta-ethiopic-models",
+    "name": "Ethiopic semantic models (am-roberta, FLAIR, word2vec) - UHH-LT",
+    "type": "model",
+    "featured": false,
+    "summary": "Amharic RoBERTa, FLAIR, fastText and word2vec models plus the amseg segmenter/tokenizer/transliterator, trained on a large Amharic web/news corpus by the University of Hamburg LT group.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Fill-Mask",
+      "Named Entity Recognition",
+      "Morphological Analysis"
+    ],
+    "authors": [
+      "Seid Muhie Yimam",
+      "Abinew Ali Ayele",
+      "Gopalakrishnan Venkatesh",
+      "Ibrahim Gashaw",
+      "Chris Biemann"
+    ],
+    "organization": "University of Hamburg LT Group",
+    "year": 2021,
+    "license": "MIT",
+    "links": [
+      {
+        "label": "Hugging Face (am-roberta)",
+        "url": "https://huggingface.co/uhhlt/am-roberta",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/uhh-lt/ethiopicmodels",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "models/uhhlt/am-roberta",
+    "github_repo": "uhh-lt/ethiopicmodels",
+    "metrics": {
+      "downloads": 250,
+      "likes": 7,
+      "stars": 22
+    }
+  },
+  {
+    "id": "amharic-sentences-corpus",
+    "name": "Amharic Sentences Corpus (Yimam et al.)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "About 6.4 million Amharic sentences compiled by the University of Hamburg LT group, used for pretraining Amharic language models and embeddings.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "domains": [
+      "News",
+      "General"
+    ],
+    "year": 2021,
+    "size": "~6.4M sentences",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/rasyosef/amharic-sentences-corpus",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Original project (GitHub)",
+        "url": "https://github.com/uhh-lt/ethiopicmodels",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "datasets/rasyosef/amharic-sentences-corpus",
+    "metrics": {
+      "downloads": 172,
+      "likes": 3
+    }
+  },
+  {
+    "id": "tigrinya-plms",
+    "name": "Tigrinya pre-trained language models (TiRoBERTa, TiBERT, TiELECTRA)",
+    "type": "model",
+    "featured": false,
+    "summary": "Monolingual Tigrinya transformer encoders (TiRoBERTa-base 125M, TiBERT-base 110M, TiELECTRA-small 14M) pretrained on the 40M-token TLMD corpus.",
+    "description": "From 'Monolingual Pre-trained Language Models for Tigrinya' (WiNLP @ EMNLP 2021). Fine-tuned variants for POS tagging, sentiment and abusive-language detection are also published under the fgaim account.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Fill-Mask",
+      "Part-of-Speech Tagging",
+      "Sentiment Analysis"
+    ],
+    "authors": [
+      "Fitsum Gaim",
+      "Wonsuk Yang",
+      "Jong C. Park"
+    ],
+    "organization": "KAIST",
+    "year": 2021,
+    "size": "14M-125M params",
+    "links": [
+      {
+        "label": "TiRoBERTa",
+        "url": "https://huggingface.co/fgaim/tiroberta-base",
+        "kind": "huggingface"
+      },
+      {
+        "label": "TiBERT",
+        "url": "https://huggingface.co/fgaim/tibert-base",
+        "kind": "huggingface"
+      },
+      {
+        "label": "TiELECTRA",
+        "url": "https://huggingface.co/fgaim/tielectra-small",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fgaim/Tigrinya-PLMs",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "models/fgaim/tiroberta-base",
+    "github_repo": "fgaim/Tigrinya-PLMs",
+    "metrics": {
+      "downloads": 196,
+      "likes": 3,
+      "stars": 8
+    }
+  },
+  {
+    "id": "tigxlnet",
+    "name": "TigXLNet",
+    "type": "model",
+    "featured": false,
+    "summary": "XLNet model transferred to Tigrinya, released with the first Tigrinya sentiment analysis dataset.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Sentiment Analysis"
+    ],
+    "authors": [
+      "Abrhalei Tela",
+      "Abraham Woubie",
+      "Ville Hautamaki"
+    ],
+    "year": 2020,
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/abrhaleitela/TigXLNet",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2006.07698",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/abrhaleitela/TigXLNet",
+    "metrics": {
+      "downloads": 5,
+      "likes": 1
+    }
+  },
+  {
+    "id": "tigrinya-sentiment",
+    "name": "Tigrinya Sentiment Analysis Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "First two-class (positive/negative) sentiment dataset for Tigrinya; the training set was built automatically and the test set labeled manually.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Sentiment Analysis"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "authors": [
+      "Abrhalei Tela",
+      "Abraham Woubie",
+      "Ville Hautamaki"
+    ],
+    "year": 2020,
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/abrhaleitela/Sentiment-Analysis-for-Tigrinya",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2006.07698",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/abrhaleitela/Sentiment-Analysis-for-Tigrinya",
+    "metrics": {
+      "downloads": 22
+    }
+  },
+  {
+    "id": "tlmd",
+    "name": "TLMD: Tigrinya Language Modeling Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Monolingual Tigrinya corpus (~0.5 GB, 40M+ tokens) from news, blogs and books, used to pretrain the Tigrinya PLMs.",
+    "description": "Version 1.0.0 published on Zenodo (July 2021). Redistribution and commercial use require permission from the original content owners (mainly shabait.com), so the license is restrictive.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "domains": [
+      "News",
+      "Literature"
+    ],
+    "authors": [
+      "Fitsum Gaim",
+      "Wonsuk Yang",
+      "Jong C. Park"
+    ],
+    "organization": "KAIST",
+    "year": 2021,
+    "size": "~40M tokens (~0.5 GB)",
+    "links": [
+      {
+        "label": "Zenodo",
+        "url": "https://zenodo.org/records/5139094",
+        "kind": "zenodo"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fgaim/Tigrinya-PLMs",
+        "kind": "github"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "tiquad",
+    "name": "TiQuAD",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Human-annotated Tigrinya extractive question answering dataset with 10.6K QA pairs over news articles; a machine-translated Tigrinya-SQuAD training set is also provided.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Question Answering",
+      "Reading Comprehension"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "Fitsum Gaim",
+      "Wonsuk Yang",
+      "Hancheol Park",
+      "Jong C. Park"
+    ],
+    "organization": "KAIST",
+    "year": 2023,
+    "license": "CC-BY-SA-4.0",
+    "size": "10.6K QA pairs (6.5K unique questions)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/fgaim/tiquad",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Tigrinya-SQuAD (HF)",
+        "url": "https://huggingface.co/datasets/fgaim/tigrinya-squad",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fgaim/TiQuAD",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (ACL 2023)",
+        "url": "https://aclanthology.org/2023.acl-long.661/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/fgaim/tiquad",
+    "github_repo": "fgaim/TiQuAD",
+    "metrics": {
+      "downloads": 118,
+      "likes": 1,
+      "stars": 3
+    }
+  },
+  {
+    "id": "tiald",
+    "name": "TiALD: Tigrinya Abusive Language Detection",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Multi-task benchmark of 13,717 Tigrinya YouTube comments annotated for abusiveness, sentiment and topic, in Ge'ez script and Latin transliteration (NeurIPS 2025 D&B).",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Hate Speech Detection",
+      "Sentiment Analysis",
+      "Topic Classification"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "authors": [
+      "Fitsum Gaim",
+      "Hoyun Song",
+      "Huije Lee",
+      "Changgeon Ko",
+      "Eui Jun Hwang",
+      "Jong C. Park"
+    ],
+    "organization": "KAIST",
+    "year": 2025,
+    "date": "2025-05-03",
+    "license": "CC-BY-4.0",
+    "size": "13,717 comments",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/fgaim/tigrinya-abusive-language-detection",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fgaim/TiALD",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2505.12116",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/fgaim/tigrinya-abusive-language-detection",
+    "github_repo": "fgaim/TiALD",
+    "metrics": {
+      "downloads": 109,
+      "likes": 5,
+      "stars": 10
+    }
+  },
+  {
+    "id": "glocr-tigrinya",
+    "name": "GLOCR: GeezLab Tigrinya OCR Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Large text-recognition / OCR dataset for Tigrinya in Ge'ez script with about 661K image-label pairs.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "OCR"
+    ],
+    "authors": [
+      "Fitsum Gaim",
+      "et al."
+    ],
+    "year": 2025,
+    "date": "2025-12-30",
+    "license": "CC-BY-4.0",
+    "size": "~661K text-line images",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/fgaim/GLOCR-Tigrinya",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fgaim/GLOCR",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "datasets/fgaim/GLOCR-Tigrinya",
+    "github_repo": "fgaim/GLOCR",
+    "metrics": {
+      "downloads": 165,
+      "stars": 3
+    }
+  },
+  {
+    "id": "tigqa",
+    "name": "TIGQA",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Expert-annotated extractive question answering dataset in Tigrinya built from public Tigrinya educational and other texts.",
+    "languages": [
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Question Answering",
+      "Reading Comprehension"
+    ],
+    "domains": [
+      "Education"
+    ],
+    "year": 2026,
+    "date": "2026-09-18",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Hailay/tigqa-extractive-qa",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Hailay/tigqa-extractive-qa",
+    "metrics": {
+      "downloads": 81
+    }
+  },
+  {
+    "id": "hornvecs",
+    "name": "HornVecs",
+    "type": "tool",
+    "featured": false,
+    "summary": "fastText-based library for learning word embeddings for Tigrinya and Amharic that models their non-concatenative (root-and-pattern) Semitic morphology.",
+    "languages": [
+      "Tigrinya",
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Sentence Embeddings",
+      "Text Classification",
+      "Morphological Analysis"
+    ],
+    "authors": [
+      "Fitsum Gaim"
+    ],
+    "year": 2021,
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/fgaim/HornVecs",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "fgaim/HornVecs",
+    "metrics": {
+      "stars": 9
+    }
+  },
+  {
+    "id": "amharic-news-text-classification",
+    "name": "Amharic News Text Classification Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "More than 50,000 Amharic news articles labeled into six categories, a standard Amharic text classification benchmark.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Text Classification",
+      "Topic Classification"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "Israel Abebe Azime",
+      "Nebil Mohammed"
+    ],
+    "year": 2021,
+    "license": "CC-BY-4.0",
+    "size": "50K+ articles, 6 classes",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/IsraelAbebe/An-Amharic-News-Text-classification-Dataset",
+        "kind": "github"
+      },
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/israel/Amharic-News-Text-classification-Dataset",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2103.05639",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/israel/Amharic-News-Text-classification-Dataset",
+    "github_repo": "IsraelAbebe/An-Amharic-News-Text-classification-Dataset",
+    "metrics": {
+      "downloads": 216,
+      "likes": 1,
+      "stars": 41
+    }
+  },
+  {
+    "id": "amharic-news-category-classification",
+    "name": "Amharic News Category Classification (rasyosef)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Cleaned Amharic news dataset with categories and headlines, usable for news classification and headline-generation/summarization; basis of the Amharic passage retrieval set.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Text Classification",
+      "Summarization"
+    ],
+    "domains": [
+      "News"
+    ],
+    "year": 2024,
+    "date": "2024-05-08",
+    "license": "CC-BY-4.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/rasyosef/amharic-news-category-classification",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/rasyosef/amharic-news-category-classification",
+    "metrics": {
+      "downloads": 115,
+      "likes": 3
+    }
+  },
+  {
+    "id": "amharic-passage-retrieval",
+    "name": "Amharic Passage Retrieval Dataset & IR Benchmarks",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "MS MARCO-style Amharic passage retrieval benchmark (news headline->article) with BM25, dense bi-encoder and ColBERT-AM baselines from an ACL 2025 Findings paper.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Information Retrieval",
+      "Sentence Embeddings",
+      "Evaluation"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "Kidist Amde Mekonnen",
+      "Yosef Worku Alemneh",
+      "Maarten de Rijke"
+    ],
+    "year": 2025,
+    "date": "2025-05-19",
+    "license": "CC-BY-4.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/rasyosef/amharic-passage-retrieval-dataset",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kidist-amde/amharic-ir-benchmarks",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2025.findings-acl.543/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/rasyosef/amharic-passage-retrieval-dataset",
+    "github_repo": "kidist-amde/amharic-ir-benchmarks",
+    "metrics": {
+      "downloads": 60,
+      "likes": 1,
+      "stars": 21
+    }
+  },
+  {
+    "id": "2airtc",
+    "name": "2AIRTC: Amharic Adhoc Information Retrieval Test Collection",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "First TREC-style Amharic ad hoc IR test collection: 12,583 documents and 240 topics (Amharic and English title/description/narrative) with relevance judgments.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Information Retrieval",
+      "Evaluation"
+    ],
+    "domains": [
+      "News",
+      "Wikipedia",
+      "Social Media"
+    ],
+    "authors": [
+      "Tilahun Yeshambel",
+      "Josiane Mothe",
+      "Yaregal Assabie"
+    ],
+    "organization": "IRIT / Addis Ababa University",
+    "year": 2020,
+    "size": "12,583 documents / 240 topics",
+    "links": [
+      {
+        "label": "IRIT Amharic resources",
+        "url": "https://www.irit.fr/AmharicResources/airtc-the-amharic-adhoc-information-retrieval-test-collection/",
+        "kind": "website"
+      },
+      {
+        "label": "Paper (CLEF 2020, HAL)",
+        "url": "https://hal.science/hal-02937672",
+        "kind": "paper"
+      },
+      {
+        "label": "Hugging Face mirror",
+        "url": "https://huggingface.co/datasets/rasyosef/2AIRTC-Amharic-Adhoc-Information-Retrieval-Test-Collection",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/rasyosef/2AIRTC-Amharic-Adhoc-Information-Retrieval-Test-Collection",
+    "metrics": {
+      "downloads": 27
+    }
+  },
+  {
+    "id": "amharic-hate-speech-uhh",
+    "name": "Amharic Hate Speech datasets (RANLP 2023, TRAC 2024)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Amharic tweets (Oct 2020 - Nov 2022) annotated for hate, offensive and normal speech, plus hate-target/intensity and multimodal meme (HateMem) datasets and a fine-tuned classifier.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Hate Speech Detection",
+      "Text Classification"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "authors": [
+      "Abinew Ali Ayele",
+      "Seid Muhie Yimam",
+      "Chris Biemann",
+      "et al."
+    ],
+    "organization": "University of Hamburg LT Group",
+    "year": 2023,
+    "date": "2023-09-22",
+    "links": [
+      {
+        "label": "Hugging Face (dataset)",
+        "url": "https://huggingface.co/datasets/uhhlt/amharichatespeechranlp",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (model)",
+        "url": "https://huggingface.co/uhhlt/amharic-hate-speech",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/uhh-lt/AmharicHateSpeech",
+        "kind": "github"
+      },
+      {
+        "label": "HateMem paper (TRAC 2024)",
+        "url": "https://aclanthology.org/2024.trac-1.10/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/uhhlt/amharichatespeechranlp",
+    "github_repo": "uhh-lt/AmharicHateSpeech",
+    "metrics": {
+      "downloads": 287,
+      "likes": 1,
+      "stars": 8
+    }
+  },
+  {
+    "id": "amharic-sentiment-tweets",
+    "name": "Amharic Sentiment (tweets)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "2,781 cleaned Amharic tweets labeled positive or negative, a compact binary sentiment dataset.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Sentiment Analysis"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "year": 2024,
+    "date": "2024-06-24",
+    "size": "2,781 tweets",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/rasyosef/amharic-sentiment",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/rasyosef/amharic-sentiment",
+    "metrics": {
+      "downloads": 66,
+      "likes": 1
+    }
+  },
+  {
+    "id": "amharic-ner-uhh",
+    "name": "Amharic Named Entity Recognition dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Amharic NER dataset sourced from the UHH-LT Ethiopic models project, reformatted on Hugging Face for token-classification training.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Named Entity Recognition"
+    ],
+    "year": 2024,
+    "date": "2024-06-25",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/rasyosef/amharic-named-entity-recognition",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Source (GitHub)",
+        "url": "https://github.com/uhh-lt/ethiopicmodels",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "datasets/rasyosef/amharic-named-entity-recognition",
+    "metrics": {
+      "downloads": 59
+    }
+  },
+  {
+    "id": "amasquad",
+    "name": "AmaSQuAD",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Machine-translated Amharic version of SQuAD 2.0 for training Amharic extractive QA models, evaluated on the human-curated Amh-QuAD set.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Question Answering",
+      "Reading Comprehension"
+    ],
+    "year": 2025,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2502.02047",
+        "kind": "paper"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "proverbeval",
+    "name": "ProverbEval",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "LLM evaluation benchmark on proverbs in Amharic, Afaan Oromo, Tigrinya, Ge'ez and English, with multiple-choice, fill-in-the-blank and generation tasks.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Tigrinya",
+      "Ge'ez",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Evaluation",
+      "Question Answering"
+    ],
+    "domains": [
+      "Literature"
+    ],
+    "authors": [
+      "Israel Abebe Azime",
+      "Atnafu Lambebo Tonja",
+      "Tadesse Destaw Belay",
+      "et al."
+    ],
+    "year": 2024,
+    "date": "2024-07-18",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/israel/ProverbEval",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2411.05049",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/israel/ProverbEval",
+    "metrics": {
+      "downloads": 721,
+      "likes": 1
+    }
+  },
+  {
+    "id": "afriguard",
+    "name": "AfriGuard",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Human-annotated LLM safety evaluation dataset for 10 African languages including Amharic and Afaan Oromo.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Evaluation",
+      "Hate Speech Detection"
+    ],
+    "year": 2026,
+    "date": "2026-05-23",
+    "license": "CC-BY-4.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/israel/AfriGuard",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/israel/AfriGuard",
+    "metrics": {
+      "downloads": 3314,
+      "likes": 4
+    }
+  },
+  {
+    "id": "afri-mcqa",
+    "name": "Afri-MCQA",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Multimodal cultural question-answering benchmark (~8K Q&A pairs) for African languages including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "multimodal",
+    "tasks": [
+      "Question Answering",
+      "Evaluation"
+    ],
+    "year": 2026,
+    "date": "2026-01-12",
+    "license": "CC-BY-NC-4.0",
+    "size": "~8K QA pairs",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Atnafu/Afri-MCQA",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Atnafu/Afri-MCQA",
+    "metrics": {
+      "downloads": 895,
+      "likes": 19
+    }
+  },
+  {
+    "id": "amharic-spell-corrector",
+    "name": "Amharic Spell Corrector",
+    "type": "tool",
+    "featured": false,
+    "summary": "Open-source Amharic spelling error detection and correction tool.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Spell Checking"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/yididiyan/amharic_spell_corrector",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "yididiyan/amharic_spell_corrector",
+    "metrics": {
+      "stars": 28
+    }
+  },
+  {
+    "id": "somali-nlp-corpus",
+    "name": "Somali NLP Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Cleaned, deduplicated Somali text corpus of ~7.9M documents and ~827M words for Somali language-model research.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "year": 2026,
+    "date": "2026-10-19",
+    "license": "Other (see card)",
+    "size": "7.9M documents / 827M words",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/somast/somali-nlp-corpus",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/somastllc/somali-nlp-corpus",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "datasets/somast/somali-nlp-corpus",
+    "github_repo": "somastllc/somali-nlp-corpus",
+    "metrics": {
+      "downloads": 138,
+      "likes": 19,
+      "stars": 116
+    }
+  },
+  {
+    "id": "sagalee",
+    "name": "Sagalee",
+    "type": "dataset",
+    "featured": true,
+    "summary": "Open-source Afaan Oromo ASR dataset of 100 hours of read speech from 283 speakers, crowdsourced via mobile app (ICASSP 2025).",
+    "languages": [
+      "Afaan Oromo"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "authors": [
+      "Turi Abu",
+      "Ying Shi",
+      "Thomas Fang Zheng",
+      "Dong Wang"
+    ],
+    "year": 2024,
+    "license": "CC-BY-NC-4.0",
+    "size": "100 hours / 283 speakers",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/turinaf/sagalee",
+        "kind": "github"
+      },
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/turiabu/Sagalee",
+        "kind": "huggingface"
+      },
+      {
+        "label": "OpenSLR 157",
+        "url": "https://openslr.org/157/",
+        "kind": "website"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2502.00421",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/turiabu/Sagalee",
+    "github_repo": "turinaf/sagalee",
+    "metrics": {
+      "downloads": 953,
+      "likes": 5,
+      "stars": 32
+    }
+  },
+  {
+    "id": "alffa-amharic",
+    "name": "ALFFA Amharic Speech Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Classic read-speech Amharic ASR corpus with lexicon and language-model resources from the ALFFA project (Kaldi recipes).",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "Solomon Teferra Abate",
+      "Martha Yifiru Tachbelie",
+      "Laurent Besacier",
+      "et al."
+    ],
+    "organization": "GETALP / ALFFA project",
+    "year": 2014,
+    "license": "MIT",
+    "size": "~20 hours read speech",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/getalp/ALFFA_PUBLIC/tree/master/ASR/AMHARIC",
+        "kind": "github"
+      },
+      {
+        "label": "Hugging Face (converted)",
+        "url": "https://huggingface.co/datasets/hadamard-2/alffa-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "github_repo": "getalp/ALFFA_PUBLIC",
+    "metrics": {
+      "stars": 55
+    }
+  },
+  {
+    "id": "waxal",
+    "name": "WAXAL",
+    "type": "dataset",
+    "featured": true,
+    "summary": "Google's large multilingual African speech corpus for ASR and TTS covering 20+ languages, including Amharic, Afaan Oromo, Sidama, Tigrinya and Wolaytta.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Sidama",
+      "Tigrinya",
+      "Wolaytta"
+    ],
+    "multilingual": true,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Text-to-Speech"
+    ],
+    "organization": "Google",
+    "year": 2026,
+    "date": "2026-01-19",
+    "license": "CC-BY-SA-4.0 / CC-BY-4.0",
+    "size": "~1,250 h transcribed ASR speech (all languages)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/google/WaxalNLP",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2602.02734",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/google/WaxalNLP",
+    "metrics": {
+      "downloads": 17994,
+      "likes": 306
+    }
+  },
+  {
+    "id": "afrivoice-ethiopia",
+    "name": "AfriVoice Ethiopia",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Speech corpus of scripted and unscripted recordings with transcriptions in Amharic, Afaan Oromo, Sidama, Tigrinya and Wolaytta, collected by Digital Umuganda.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Sidama",
+      "Tigrinya",
+      "Wolaytta"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Digital Umuganda",
+    "year": 2025,
+    "date": "2025-12-02",
+    "license": "CC-BY-4.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+    "metrics": {
+      "downloads": 612,
+      "likes": 3
+    }
+  },
+  {
+    "id": "ethio-asr",
+    "name": "Ethio-ASR",
+    "type": "model",
+    "featured": true,
+    "summary": "Multilingual CTC speech recognition and language identification models for Amharic, Afaan Oromo, Sidama, Tigrinya and Wolaytta, trained on WAXAL (94M-1B params).",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Sidama",
+      "Tigrinya",
+      "Wolaytta"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "authors": [
+      "Badr M. Abdullah",
+      "Israel Abebe Azime",
+      "Atnafu Lambebo Tonja",
+      "et al."
+    ],
+    "year": 2026,
+    "date": "2026-03-24",
+    "license": "CC-BY-NC-4.0 (multilingual) / CC-BY-4.0 (some monolingual)",
+    "size": "94M / 300M / 600M / 1B params",
+    "links": [
+      {
+        "label": "Hugging Face (multilingual 300M)",
+        "url": "https://huggingface.co/badrex/Ethio-ASR-multilingual-300M",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (Amharic)",
+        "url": "https://huggingface.co/badrex/Ethio-ASR-amharic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2603.23654",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/badrex/Ethio-ASR-multilingual-300M",
+    "metrics": {
+      "downloads": 32
+    }
+  },
+  {
+    "id": "common-voice-amharic",
+    "name": "Mozilla Common Voice (Amharic and other Ethiopian languages)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Crowdsourced read-speech corpus with validated clips for Amharic and other languages; since Oct 2025 releases are distributed via Mozilla Data Collective.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": true,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Mozilla Foundation",
+    "year": 2019,
+    "license": "CC0-1.0",
+    "links": [
+      {
+        "label": "Common Voice (Amharic)",
+        "url": "https://commonvoice.mozilla.org/am",
+        "kind": "website"
+      },
+      {
+        "label": "Mozilla Data Collective",
+        "url": "https://datacollective.mozillafoundation.org",
+        "kind": "website"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/1912.06670",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/mozilla-foundation/common_voice_17_0",
+    "metrics": {
+      "downloads": 3227,
+      "likes": 55
+    }
+  },
+  {
+    "id": "fleurs",
+    "name": "FLEURS",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Speech version of FLORES: n-way parallel read speech in 102 languages including Amharic, Afaan Oromo and Somali, for ASR, speech LID and speech translation evaluation.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Speech Translation",
+      "Evaluation"
+    ],
+    "organization": "Google",
+    "year": 2022,
+    "date": "2022-04-19",
+    "license": "CC-BY-4.0",
+    "size": "~12 h per language",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/google/fleurs",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2205.12446",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/google/fleurs",
+    "metrics": {
+      "downloads": 314001,
+      "likes": 552
+    }
+  },
+  {
+    "id": "leyu-amharic-dialect-speech",
+    "name": "Leyu Amharic dialect speech corpora",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Parallel speech-transcript corpora for Amharic dialects (Addis Ababa, Gojjam, Gonder, Shewa, Wello), useful for dialect-robust ASR.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "year": 2026,
+    "date": "2026-08-05",
+    "license": "CC-BY-4.0",
+    "links": [
+      {
+        "label": "Addis Ababa dialect",
+        "url": "https://huggingface.co/datasets/leyu-amharic/leyu-amharic-addis-ababa-dialect",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Gojjam dialect",
+        "url": "https://huggingface.co/datasets/leyu-amharic/leyu-amharic-gojjam-dialect",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Wello dialect",
+        "url": "https://huggingface.co/datasets/leyu-amharic/leyu-amharic-wello-dialect",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/leyu-amharic/leyu-amharic-addis-ababa-dialect",
+    "metrics": {
+      "downloads": 508,
+      "likes": 1
+    }
+  },
+  {
+    "id": "wav2vec2-xlsr-amharic",
+    "name": "wav2vec2-large-xlsr-53-amharic",
+    "type": "model",
+    "featured": false,
+    "summary": "XLS-R 53 wav2vec 2.0 model fine-tuned for Amharic speech recognition; one of the most downloaded Amharic ASR checkpoints on Hugging Face.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "year": 2023,
+    "date": "2023-05-18",
+    "license": "MIT",
+    "size": "~300M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/agkphysics/wav2vec2-large-xlsr-53-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/agkphysics/wav2vec2-large-xlsr-53-amharic",
+    "metrics": {
+      "downloads": 5327,
+      "likes": 6
+    }
+  },
+  {
+    "id": "mms-tts-ethiopian",
+    "name": "MMS-TTS (Amharic, Tigrinya, Oromo, Somali)",
+    "type": "model",
+    "featured": false,
+    "summary": "Meta MMS single-language VITS text-to-speech checkpoints for Amharic, Tigrinya, Afaan Oromo and Somali, among 1,100+ MMS TTS languages.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "speech",
+    "tasks": [
+      "Text-to-Speech"
+    ],
+    "organization": "Meta AI",
+    "year": 2023,
+    "date": "2023-09-01",
+    "license": "CC-BY-NC-4.0",
+    "links": [
+      {
+        "label": "mms-tts-amh",
+        "url": "https://huggingface.co/facebook/mms-tts-amh",
+        "kind": "huggingface"
+      },
+      {
+        "label": "mms-tts-tir",
+        "url": "https://huggingface.co/facebook/mms-tts-tir",
+        "kind": "huggingface"
+      },
+      {
+        "label": "mms-tts-orm",
+        "url": "https://huggingface.co/facebook/mms-tts-orm",
+        "kind": "huggingface"
+      },
+      {
+        "label": "mms-tts-som",
+        "url": "https://huggingface.co/facebook/mms-tts-som",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2305.13516",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/facebook/mms-tts-amh",
+    "metrics": {
+      "downloads": 1879,
+      "likes": 8
+    }
+  },
+  {
+    "id": "omnivoice-amharic",
+    "name": "OmniVoice Amharic TTS + Amharic synthetic speech corpus",
+    "type": "model",
+    "featured": false,
+    "summary": "Amharic text-to-speech model, with a companion 408.5-hour synthetic studio-quality Amharic speech corpus (146K clips) generated by it.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Text-to-Speech",
+      "Speech Recognition"
+    ],
+    "year": 2026,
+    "date": "2026-04-22",
+    "license": "Apache-2.0 (model) / CC-BY-4.0 (corpus)",
+    "size": "Corpus: 146,359 clips / 408.5 h",
+    "links": [
+      {
+        "label": "Hugging Face (model)",
+        "url": "https://huggingface.co/Lab-et/omnivoice-amharic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (corpus)",
+        "url": "https://huggingface.co/datasets/Lab-et/amharic-corpus",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/Lab-et/omnivoice-amharic",
+    "metrics": {
+      "downloads": 522,
+      "likes": 13
+    }
+  },
+  {
+    "id": "amharic-tts-benchmark",
+    "name": "Amharic TTS Benchmark (Addis AI)",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Comparative evaluation of seven Amharic text-to-speech systems plus human recordings on 100 prompts drawn from three open datasets.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Text-to-Speech",
+      "Evaluation"
+    ],
+    "organization": "Addis AI",
+    "year": 2026,
+    "date": "2026-08-18",
+    "license": "Other (see card)",
+    "size": "100 prompts x 8 systems",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/addisai/amharic-tts-benchmark",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/addisai/amharic-tts-benchmark",
+    "metrics": {
+      "downloads": 905
+    }
+  },
+  {
+    "id": "hhd-ethiopic",
+    "name": "HHD-Ethiopic",
+    "type": "dataset",
+    "featured": true,
+    "summary": "Historical handwritten Ethiopic OCR dataset of ~80K text-line images from 18th-20th century manuscripts with transcriptions, plus baselines and human-level performance (ICDAR 2024).",
+    "languages": [
+      "Ge'ez",
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "OCR",
+      "Handwriting Recognition"
+    ],
+    "domains": [
+      "Religion",
+      "Literature"
+    ],
+    "authors": [
+      "Birhanu Hailu Belay",
+      "et al."
+    ],
+    "year": 2023,
+    "date": "2023-05-22",
+    "license": "MIT",
+    "size": "~80K text-line images",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/bdu-birhanu/HHD-Ethiopic",
+        "kind": "github"
+      },
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/OCR-Ethiopic/HHD-Ethiopic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Zenodo",
+        "url": "https://zenodo.org/records/7978722",
+        "kind": "zenodo"
+      }
+    ],
+    "hf_id": "datasets/OCR-Ethiopic/HHD-Ethiopic",
+    "github_repo": "bdu-birhanu/HHD-Ethiopic",
+    "metrics": {
+      "downloads": 837,
+      "likes": 1,
+      "stars": 5
+    }
+  },
+  {
+    "id": "adocr",
+    "name": "ADOCR: Amharic Database for OCR",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Amharic OCR database with ~337K printed and synthetic text-line images (48x128 grey-level) plus character images; used in ICDAR 2019 / ICPRAM 2021 benchmarks.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "OCR"
+    ],
+    "authors": [
+      "Birhanu Hailu Belay",
+      "Tewodros Habtegebrial",
+      "Marcus Liwicki",
+      "Gebeyehu Belay",
+      "Didier Stricker"
+    ],
+    "year": 2019,
+    "size": "~337,332 text-line images",
+    "links": [
+      {
+        "label": "Dataset page",
+        "url": "https://bdu-birhanu.github.io/amharic.html",
+        "kind": "website"
+      },
+      {
+        "label": "Paper (Applied Sciences 2020)",
+        "url": "https://mdpi.com/2076-3417/10/3/1117",
+        "kind": "paper"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "fidel-ocr",
+    "name": "Fidel: Sentence-level Amharic OCR Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Large sentence-level Amharic OCR dataset spanning handwritten, typed and synthetic text images.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "OCR",
+      "Handwriting Recognition"
+    ],
+    "year": 2026,
+    "date": "2026-02-06",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Muller01/fidel-dataset",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Muller01/fidel-dataset",
+    "metrics": {
+      "downloads": 82
+    }
+  },
+  {
+    "id": "handwritten-amharic-characters",
+    "name": "Handwritten Amharic Character Dataset (Mendeley)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "28x28 images of handwritten Amharic characters covering 34 base characters and 27 labialized characters.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Handwriting Recognition",
+      "Image Classification"
+    ],
+    "links": [
+      {
+        "label": "Mendeley Data",
+        "url": "https://data.mendeley.com/datasets/92swcchdyy",
+        "kind": "website"
+      },
+      {
+        "label": "Hugging Face mirror",
+        "url": "https://huggingface.co/datasets/DevnilMaster1/Handwritten-Amharic-character-Dataset",
+        "kind": "huggingface"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "hawdb",
+    "name": "HAWDB: Handwritten Amharic Word Database",
+    "type": "dataset",
+    "featured": false,
+    "summary": "33,672 handwritten Amharic word images with labels for offline handwriting recognition.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Handwriting Recognition",
+      "OCR"
+    ],
+    "size": "33,672 word images",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sites.google.com/view/hawdb-v1",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ahcr-238",
+    "name": "AHCR-238",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Large-scale handwritten Amharic character dataset with 130,900 images across all 238 core syllabary classes, released with baseline code (NeurIPS 2026).",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Handwriting Recognition",
+      "Image Classification"
+    ],
+    "year": 2026,
+    "size": "130,900 images / 238 classes",
+    "links": [
+      {
+        "label": "NeurIPS 2026",
+        "url": "https://neurips.cc/virtual/2026/180518",
+        "kind": "paper"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ethiopian-sign-language-continuous",
+    "name": "Continuous Ethiopian Sign Language (EthSL) dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Multi-signer continuous Ethiopian Sign Language dataset: 2,220 videos of 50 sentences by 22 signers, with video and skeleton baselines (NeurIPS 2026).",
+    "languages": [],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Sign Language"
+    ],
+    "year": 2026,
+    "size": "2,220 videos / 50 sentences / 22 signers",
+    "links": [
+      {
+        "label": "NeurIPS 2026",
+        "url": "https://neurips.cc/virtual/2026/162644",
+        "kind": "paper"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ethiopia-wheat-leaf",
+    "name": "Wheat Leaf Dataset (Holeta, Ethiopia)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "407 field images of wheat leaves from Holeta, Ethiopia labeled stripe rust, Septoria or healthy, for crop disease classification.",
+    "languages": [],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Image Classification"
+    ],
+    "domains": [
+      "Agriculture"
+    ],
+    "authors": [
+      "Hawi Getachew"
+    ],
+    "year": 2021,
+    "size": "407 images (208 stripe rust / 97 Septoria / 102 healthy)",
+    "links": [
+      {
+        "label": "Mendeley Data",
+        "url": "https://data.mendeley.com/datasets/wgd66f8n6h",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ethct2020",
+    "name": "EthCT2020: Ethiopian Crop Type dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "2,793 georeferenced in-situ crop-type samples from smallholder wheat-based farming systems (Meher 2020/21) for remote-sensing crop mapping.",
+    "languages": [],
+    "multilingual": false,
+    "modality": "tabular",
+    "tasks": [
+      "Image Classification"
+    ],
+    "domains": [
+      "Agriculture"
+    ],
+    "year": 2024,
+    "size": "2,793 samples",
+    "links": [
+      {
+        "label": "Mendeley Data",
+        "url": "https://data.mendeley.com/datasets/mfpvmk8cnm",
+        "kind": "website"
+      },
+      {
+        "label": "Data paper",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11058092/",
+        "kind": "paper"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ethiopia-tb-ultrasound",
+    "name": "TB lesion database (lung ultrasound, Ethiopia)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Patient data from a cross-sectional study of lung-ultrasound patterns of pulmonary tuberculosis in a high-endemic, low-resource area of Ethiopia.",
+    "languages": [],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Medical Imaging"
+    ],
+    "domains": [
+      "Health"
+    ],
+    "links": [
+      {
+        "label": "Mendeley Data",
+        "url": "https://data.mendeley.com/datasets/ykk6fbn388",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ldc-lorelei-somali",
+    "name": "LORELEI Somali Representative Language Pack (LDC2026T03)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "LDC pack with Somali monolingual text, Somali-English parallel text, annotations and a Somali lexicon from DARPA LORELEI.",
+    "languages": [
+      "Somali",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Named Entity Recognition",
+      "Language Modeling"
+    ],
+    "organization": "Linguistic Data Consortium",
+    "year": 2026,
+    "license": "LDC license",
+    "links": [
+      {
+        "label": "LDC catalog",
+        "url": "https://catalog.ldc.upenn.edu/LDC2026T03",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ldc-lorelei-oromo",
+    "name": "LORELEI Oromo Incident Language Pack (LDC2020T11)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Oromo text, annotations and supplemental resources used in the DARPA LORELEI / LoReHLT 2017 evaluation.",
+    "languages": [
+      "Afaan Oromo",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Named Entity Recognition"
+    ],
+    "organization": "Linguistic Data Consortium",
+    "year": 2020,
+    "license": "LDC license",
+    "links": [
+      {
+        "label": "LDC catalog",
+        "url": "https://catalog.ldc.upenn.edu/LDC2020T11",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ldc-lorelei-tigrinya",
+    "name": "LORELEI Tigrinya Incident Language Pack (LDC2020T22)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Tigrinya and English text, annotations and supplemental resources from the DARPA LORELEI program.",
+    "languages": [
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Named Entity Recognition"
+    ],
+    "organization": "Linguistic Data Consortium",
+    "year": 2020,
+    "license": "LDC license",
+    "links": [
+      {
+        "label": "LDC catalog",
+        "url": "https://catalog.ldc.upenn.edu/LDC2020T22",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "ldc-lorelei-multiway",
+    "name": "LORELEI Multiway Translated Text (LDC2026T06)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Multiway-translated text spanning the LORELEI Representative Language Packs (2016-2019), including Amharic and Somali.",
+    "languages": [
+      "Amharic",
+      "Somali",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "Linguistic Data Consortium",
+    "year": 2026,
+    "license": "LDC license",
+    "links": [
+      {
+        "label": "LDC catalog",
+        "url": "https://catalog.ldc.upenn.edu/LDC2026T06",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "lesan-mt",
+    "name": "Lesan",
+    "type": "tool",
+    "featured": false,
+    "summary": "Ethiopian machine translation service (human-in-the-loop trained) for Amharic, Tigrinya and English, built by Lesan AI.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "Lesan AI",
+    "links": [
+      {
+        "label": "Lesan translate",
+        "url": "https://lesan.ai/translate",
+        "kind": "website"
+      },
+      {
+        "label": "Lesan AI",
+        "url": "https://lesan.ai",
+        "kind": "website"
+      }
+    ],
+    "metrics": {}
+  },
+  {
+    "id": "afrolid",
+    "name": "AfroLID",
+    "type": "tool",
+    "featured": false,
+    "summary": "Neural language identification tool for 517 African languages and varieties, including many Ethiopian languages (EMNLP 2022).",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Text Classification"
+    ],
+    "organization": "UBC NLP",
+    "year": 2022,
+    "size": "517 languages",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/UBC-NLP/afrolid",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2022.emnlp-main.128/",
+        "kind": "paper"
+      }
+    ],
+    "github_repo": "UBC-NLP/afrolid",
+    "metrics": {
+      "stars": 40
+    }
+  },
+  {
+    "id": "afrisenti",
+    "name": "AfriSenti (SemEval-2023 Task 12)",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Twitter sentiment benchmark of 110K+ tweets in 14 African languages, including Amharic, Afaan Oromo and Tigrinya; basis of SemEval-2023 Task 12.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Sentiment Analysis",
+      "Evaluation"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "authors": [
+      "Shamsuddeen Hassan Muhammad",
+      "Idris Abdulmumin",
+      "Seid Muhie Yimam",
+      "et al."
+    ],
+    "year": 2023,
+    "date": "2023-02-16",
+    "size": "110K+ tweets (14 languages)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/shmuhammad/AfriSenti-twitter-sentiment",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/afrisenti-semeval/afrisent-semeval-2023",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (EMNLP 2023)",
+        "url": "https://aclanthology.org/2023.emnlp-main.862/",
+        "kind": "paper"
+      },
+      {
+        "label": "SemEval-2023 Task 12",
+        "url": "https://aclanthology.org/2023.semeval-1.315/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/shmuhammad/AfriSenti-twitter-sentiment",
+    "github_repo": "afrisenti-semeval/afrisent-semeval-2023",
+    "metrics": {
+      "downloads": 1870,
+      "likes": 9,
+      "stars": 52
+    }
+  },
+  {
+    "id": "afrihate",
+    "name": "AfriHate",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Multilingual hate speech and abusive language datasets in 15 African languages, annotated by native speakers, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Hate Speech Detection",
+      "Evaluation"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "year": 2025,
+    "license": "Apache-2.0",
+    "size": "15 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/afrihate/afrihate",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2501.08284",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/afrihate/afrihate",
+    "metrics": {
+      "downloads": 437,
+      "likes": 14
+    }
+  },
+  {
+    "id": "masakhaner",
+    "name": "MasakhaNER 1.0",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Named entity recognition dataset for ten African languages, including Amharic, annotated on news text with PER, ORG, LOC and DATE entities.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Named Entity Recognition"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "David Ifeoluwa Adelani",
+      "et al."
+    ],
+    "organization": "Masakhane",
+    "year": 2021,
+    "size": "10 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/masakhane/masakhaner",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/masakhane-io/masakhane-ner",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (TACL 2021)",
+        "url": "https://aclanthology.org/2021.tacl-1.66/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/masakhane/masakhaner",
+    "github_repo": "masakhane-io/masakhane-ner",
+    "metrics": {
+      "downloads": 710,
+      "likes": 11,
+      "stars": 125
+    }
+  },
+  {
+    "id": "masakhanews",
+    "name": "MasakhaNEWS",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "News topic classification benchmark for 16 African languages, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Topic Classification",
+      "Text Classification",
+      "Evaluation"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "David Ifeoluwa Adelani",
+      "et al."
+    ],
+    "organization": "Masakhane",
+    "year": 2023,
+    "date": "2023-04-20",
+    "license": "AFL-3.0",
+    "size": "16 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/masakhane/masakhanews",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/masakhane-io/masakhane-news",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (IJCNLP-AACL 2023)",
+        "url": "https://aclanthology.org/2023.ijcnlp-main.10/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/masakhane/masakhanews",
+    "github_repo": "masakhane-io/masakhane-news",
+    "metrics": {
+      "downloads": 2418,
+      "likes": 20,
+      "stars": 27
+    }
+  },
+  {
+    "id": "mafand-mt",
+    "name": "MAFAND-MT",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "News-domain machine translation benchmark for 21 African languages, including Amharic-English, created by Masakhane translators.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Evaluation"
+    ],
+    "domains": [
+      "News"
+    ],
+    "authors": [
+      "David Ifeoluwa Adelani",
+      "et al."
+    ],
+    "organization": "Masakhane",
+    "year": 2022,
+    "date": "2022-08-22",
+    "license": "CC-BY-NC-4.0",
+    "size": "21 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/masakhane/mafand",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/masakhane-io/lafand-mt",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (NAACL 2022)",
+        "url": "https://aclanthology.org/2022.naacl-main.223/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/masakhane/mafand",
+    "github_repo": "masakhane-io/lafand-mt",
+    "metrics": {
+      "downloads": 809,
+      "likes": 21,
+      "stars": 71
+    }
+  },
+  {
+    "id": "irokobench",
+    "name": "IrokoBench (AfriXNLI, AfriMMLU, AfriMGSM)",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Human-translated LLM benchmark for 17 African languages, including Amharic and Afaan Oromo, covering NLI (AfriXNLI), knowledge QA (AfriMMLU) and math reasoning (AfriMGSM).",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Natural Language Inference",
+      "Question Answering",
+      "Evaluation"
+    ],
+    "authors": [
+      "David Ifeoluwa Adelani",
+      "et al."
+    ],
+    "organization": "Masakhane",
+    "year": 2024,
+    "date": "2024-04-26",
+    "license": "Apache-2.0",
+    "size": "17 languages, 3 tasks",
+    "links": [
+      {
+        "label": "AfriXNLI (HF)",
+        "url": "https://huggingface.co/datasets/masakhane/afrixnli",
+        "kind": "huggingface"
+      },
+      {
+        "label": "AfriMMLU (HF)",
+        "url": "https://huggingface.co/datasets/masakhane/afrimmlu",
+        "kind": "huggingface"
+      },
+      {
+        "label": "AfriMGSM (HF)",
+        "url": "https://huggingface.co/datasets/masakhane/afrimgsm",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (NAACL 2025)",
+        "url": "https://aclanthology.org/2025.naacl-long.139/",
+        "kind": "paper"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2406.03368",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/masakhane/afrimmlu",
+    "metrics": {
+      "downloads": 2496,
+      "likes": 13
+    }
+  },
+  {
+    "id": "afrobench",
+    "name": "AfroBench",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Large-scale LLM evaluation suite covering 64 African languages, 15 tasks and 22 datasets, including Ethiopian languages, with a public leaderboard.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Evaluation"
+    ],
+    "authors": [
+      "Jessica Ojo",
+      "Kelechi Ogueji",
+      "Pontus Stenetorp",
+      "David Ifeoluwa Adelani"
+    ],
+    "organization": "McGill NLP / Mila",
+    "year": 2025,
+    "size": "64 languages / 15 tasks / 22 datasets",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/McGill-NLP/AfroBench",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2311.07978",
+        "kind": "paper"
+      }
+    ],
+    "github_repo": "McGill-NLP/AfroBench",
+    "metrics": {
+      "stars": 24
+    }
+  },
+  {
+    "id": "uhura",
+    "name": "Uhura (ARC-Easy & TruthfulQA)",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Human-translated science QA (Uhura-ARC-Easy) and truthfulness (Uhura-TruthfulQA) benchmarks for six African languages including Amharic (LREC 2026).",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Question Answering",
+      "Evaluation"
+    ],
+    "organization": "Masakhane",
+    "year": 2024,
+    "date": "2024-08-26",
+    "license": "MIT",
+    "size": "6 African languages",
+    "links": [
+      {
+        "label": "Uhura-ARC-Easy (HF)",
+        "url": "https://huggingface.co/datasets/masakhane/uhura-arc-easy",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Uhura-TruthfulQA (HF)",
+        "url": "https://huggingface.co/datasets/masakhane/uhura-truthfulqa",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (LREC 2026)",
+        "url": "https://aclanthology.org/2026.lrec-1.115/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/masakhane/uhura-arc-easy",
+    "metrics": {
+      "downloads": 870,
+      "likes": 1
+    }
+  },
+  {
+    "id": "sib-200",
+    "name": "SIB-200",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Topic classification benchmark built on FLORES-200 for 205 languages and dialects, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Topic Classification",
+      "Evaluation"
+    ],
+    "authors": [
+      "David Ifeoluwa Adelani",
+      "et al."
+    ],
+    "year": 2023,
+    "license": "CC-BY-SA-4.0",
+    "size": "205 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Davlan/sib200",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/dadelani/sib-200",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2309.07445",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/Davlan/sib200",
+    "github_repo": "dadelani/sib-200",
+    "metrics": {
+      "downloads": 16199,
+      "likes": 25,
+      "stars": 28
+    }
+  },
+  {
+    "id": "flores-plus",
+    "name": "FLORES-200 / FLORES+",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Standard multilingual MT evaluation benchmark (~2,000 professionally translated sentences per language) for 200+ languages, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Evaluation"
+    ],
+    "organization": "Meta AI / Open Language Data Initiative",
+    "year": 2022,
+    "license": "CC-BY-SA-4.0",
+    "size": "~2,000 sentences x 200+ languages",
+    "links": [
+      {
+        "label": "Hugging Face (FLORES+)",
+        "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub (FLORES)",
+        "url": "https://github.com/facebookresearch/flores",
+        "kind": "github"
+      },
+      {
+        "label": "NLLB paper",
+        "url": "https://arxiv.org/abs/2207.04672",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/openlanguagedata/flores_plus",
+    "github_repo": "facebookresearch/flores",
+    "metrics": {
+      "downloads": 34928,
+      "likes": 275,
+      "stars": 769
+    }
+  },
+  {
+    "id": "ntrex-128",
+    "name": "NTREX-128",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "News test references for MT evaluation: 1,997 English WMT19 news sentences translated into 128 languages, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Evaluation"
+    ],
+    "domains": [
+      "News"
+    ],
+    "organization": "Microsoft",
+    "year": 2022,
+    "license": "CC-BY-SA-4.0",
+    "size": "1,997 sentences x 128 languages",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MicrosoftTranslator/NTREX",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2022.sumeval-1.4/",
+        "kind": "paper"
+      }
+    ],
+    "github_repo": "MicrosoftTranslator/NTREX",
+    "metrics": {
+      "stars": 87
+    }
+  },
+  {
+    "id": "belebele",
+    "name": "Belebele",
+    "type": "benchmark",
+    "featured": true,
+    "summary": "Parallel multiple-choice reading comprehension benchmark over FLORES passages in 122 language variants, including Amharic, Afaan Oromo and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Reading Comprehension",
+      "Question Answering",
+      "Evaluation"
+    ],
+    "organization": "Meta AI",
+    "year": 2023,
+    "date": "2023-09-01",
+    "license": "CC-BY-SA-4.0",
+    "size": "900 questions x 122 variants",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/facebook/belebele",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/facebookresearch/belebele",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2308.16884",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/facebook/belebele",
+    "github_repo": "facebookresearch/belebele",
+    "metrics": {
+      "downloads": 68826,
+      "likes": 145,
+      "stars": 342
+    }
+  },
+  {
+    "id": "xl-sum",
+    "name": "XL-Sum",
+    "type": "dataset",
+    "featured": false,
+    "summary": "1.35M BBC article-summary pairs in 45 languages for abstractive summarization, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Summarization"
+    ],
+    "domains": [
+      "News"
+    ],
+    "organization": "BUET CSE NLP",
+    "year": 2021,
+    "license": "CC-BY-NC-SA-4.0",
+    "size": "1.35M pairs (45 languages)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/csebuetnlp/xlsum",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/csebuetnlp/xl-sum",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (Findings of ACL 2021)",
+        "url": "https://aclanthology.org/2021.findings-acl.413/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/csebuetnlp/xlsum",
+    "github_repo": "csebuetnlp/xl-sum",
+    "metrics": {
+      "downloads": 13197,
+      "likes": 160,
+      "stars": 279
+    }
+  },
+  {
+    "id": "afridocmt",
+    "name": "AfriDoc-MT",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Document- and sentence-level English-to-African MT corpus in health and tech domains for Amharic, Hausa, Swahili, Yoruba and Zulu.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "domains": [
+      "Health"
+    ],
+    "organization": "Masakhane",
+    "year": 2025,
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/masakhane/AfriDocMT",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2501.06374",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/masakhane/AfriDocMT",
+    "metrics": {
+      "downloads": 732,
+      "likes": 9
+    }
+  },
+  {
+    "id": "africlirmatrix",
+    "name": "AfriCLIRMatrix",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Cross-lingual IR test collection with English queries and documents in 15 African languages (from Wikipedia), including Amharic, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Somali",
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Information Retrieval",
+      "Evaluation"
+    ],
+    "domains": [
+      "Wikipedia"
+    ],
+    "organization": "University of Waterloo (castorini)",
+    "year": 2022,
+    "date": "2022-11-17",
+    "license": "Apache-2.0",
+    "size": "15 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/castorini/africlirmatrix",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (EMNLP 2022)",
+        "url": "https://aclanthology.org/2022.emnlp-main.597/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/castorini/africlirmatrix",
+    "metrics": {
+      "downloads": 276,
+      "likes": 5
+    }
+  },
+  {
+    "id": "aya-dataset",
+    "name": "Aya Dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Human-curated multilingual instruction-tuning dataset (~204K prompt-completion pairs in 65+ languages) from the Aya open-science community, including Amharic and Somali.",
+    "languages": [
+      "Amharic",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning"
+    ],
+    "organization": "Cohere Labs",
+    "year": 2024,
+    "date": "2024-01-31",
+    "license": "Apache-2.0",
+    "size": "~204K examples",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/CohereLabs/aya_dataset",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2402.06619",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/CohereLabs/aya_dataset",
+    "metrics": {
+      "downloads": 30773,
+      "likes": 378
+    }
+  },
+  {
+    "id": "aya-collection",
+    "name": "Aya Collection",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Massive multilingual instruction collection (templated and translated datasets, 100+ languages) released with Aya, including Amharic.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning"
+    ],
+    "organization": "Cohere Labs",
+    "year": 2024,
+    "date": "2024-01-31",
+    "license": "Apache-2.0",
+    "size": "513M instances",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/CohereLabs/aya_collection",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2402.06619",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/CohereLabs/aya_collection",
+    "metrics": {
+      "downloads": 13713,
+      "likes": 247
+    }
+  },
+  {
+    "id": "aya-101",
+    "name": "Aya-101",
+    "type": "model",
+    "featured": false,
+    "summary": "13B mT5-based instruction-following model covering 101 languages, including Amharic and Somali.",
+    "languages": [
+      "Amharic",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Text Generation",
+      "Instruction Tuning",
+      "Machine Translation"
+    ],
+    "organization": "Cohere Labs",
+    "year": 2024,
+    "date": "2024-02-08",
+    "license": "Apache-2.0",
+    "size": "13B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/CohereLabs/aya-101",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2402.07827",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/CohereLabs/aya-101",
+    "metrics": {
+      "downloads": 4714,
+      "likes": 667
+    }
+  },
+  {
+    "id": "nllb-200",
+    "name": "NLLB-200",
+    "type": "model",
+    "featured": true,
+    "summary": "Meta's 'No Language Left Behind' translation models for 200 languages, including Amharic, Afaan Oromo, Somali and Tigrinya; a common baseline for Ethiopian MT.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "Meta AI",
+    "year": 2022,
+    "date": "2022-07-08",
+    "license": "CC-BY-NC-4.0",
+    "size": "600M (distilled) to 54.5B (MoE) params",
+    "links": [
+      {
+        "label": "Hugging Face (3.3B)",
+        "url": "https://huggingface.co/facebook/nllb-200-3.3B",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (distilled 600M)",
+        "url": "https://huggingface.co/facebook/nllb-200-distilled-600M",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub (fairseq nllb)",
+        "url": "https://github.com/facebookresearch/fairseq/tree/nllb",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2207.04672",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/facebook/nllb-200-3.3B",
+    "github_repo": "facebookresearch/fairseq",
+    "metrics": {
+      "downloads": 199892,
+      "likes": 489,
+      "stars": 32206
+    }
+  },
+  {
+    "id": "mms",
+    "name": "MMS (Massively Multilingual Speech)",
+    "type": "model",
+    "featured": true,
+    "summary": "Meta's wav2vec 2.0-based speech models for ASR in 1,100+ languages (mms-1b-all) plus language ID and TTS, covering many Ethiopian languages.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Text-to-Speech"
+    ],
+    "organization": "Meta AI",
+    "year": 2023,
+    "date": "2023-05-27",
+    "license": "CC-BY-NC-4.0",
+    "size": "1B params (mms-1b-all)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/facebook/mms-1b-all",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2305.13516",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/facebook/mms-1b-all",
+    "metrics": {
+      "downloads": 309194,
+      "likes": 216
+    }
+  },
+  {
+    "id": "seamless-m4t-v2",
+    "name": "SeamlessM4T v2",
+    "type": "model",
+    "featured": false,
+    "summary": "Massively multilingual speech/text translation model (speech-to-text, speech-to-speech, text-to-text, ASR) for ~100 languages, including Amharic.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": true,
+    "modality": "multimodal",
+    "tasks": [
+      "Speech Translation",
+      "Machine Translation",
+      "Speech Recognition"
+    ],
+    "organization": "Meta AI",
+    "year": 2023,
+    "date": "2023-11-29",
+    "license": "CC-BY-NC-4.0",
+    "size": "2.3B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/facebook/seamless-m4t-v2-large",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/facebookresearch/seamless_communication",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2312.05187",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/facebook/seamless-m4t-v2-large",
+    "github_repo": "facebookresearch/seamless_communication",
+    "metrics": {
+      "downloads": 424291,
+      "likes": 1033,
+      "stars": 11920
+    }
+  },
+  {
+    "id": "omnilingual-asr",
+    "name": "Omnilingual ASR",
+    "type": "model",
+    "featured": false,
+    "summary": "Meta's open-source ASR model family supporting 1,600+ languages, including many low-resource Ethiopian languages; released with a 348-language speech corpus.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "Somali"
+    ],
+    "multilingual": true,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Meta AI",
+    "year": 2025,
+    "date": "2025-11-27",
+    "license": "Apache-2.0",
+    "size": "300M to 7B params",
+    "links": [
+      {
+        "label": "Hugging Face (CTC 1B)",
+        "url": "https://huggingface.co/facebook/omniASR-CTC-1B",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/facebookresearch/omnilingual-asr",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2511.09690",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/facebook/omniASR-CTC-1B",
+    "github_repo": "facebookresearch/omnilingual-asr",
+    "metrics": {
+      "likes": 12,
+      "stars": 2994
+    }
+  },
+  {
+    "id": "afro-xlmr",
+    "name": "AfroXLMR",
+    "type": "model",
+    "featured": true,
+    "summary": "XLM-R adapted to African languages via multilingual adaptive fine-tuning; afro-xlmr-large covers 17 African languages (incl. Amharic, Oromo, Somali) and afro-xlmr-large-76L adds Tigrinya and more.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask",
+      "Language Modeling",
+      "Named Entity Recognition",
+      "Sentiment Analysis"
+    ],
+    "authors": [
+      "Jesujoba O. Alabi",
+      "David Ifeoluwa Adelani",
+      "Marius Mosbach",
+      "Dietrich Klakow"
+    ],
+    "year": 2022,
+    "date": "2022-05-20",
+    "license": "MIT",
+    "size": "~560M params (large)",
+    "links": [
+      {
+        "label": "Hugging Face (large)",
+        "url": "https://huggingface.co/Davlan/afro-xlmr-large",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (large-76L)",
+        "url": "https://huggingface.co/Davlan/afro-xlmr-large-76L",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (COLING 2022)",
+        "url": "https://aclanthology.org/2022.coling-1.382/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/Davlan/afro-xlmr-large",
+    "metrics": {
+      "downloads": 7528,
+      "likes": 12
+    }
+  },
+  {
+    "id": "afriberta",
+    "name": "AfriBERTa",
+    "type": "model",
+    "featured": false,
+    "summary": "Multilingual BERT-style models pretrained from scratch on ~1GB of text in 11 African languages, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask",
+      "Language Modeling",
+      "Named Entity Recognition",
+      "Text Classification"
+    ],
+    "authors": [
+      "Kelechi Ogueji",
+      "Yuxin Zhu",
+      "Jimmy Lin"
+    ],
+    "organization": "University of Waterloo (castorini)",
+    "year": 2021,
+    "license": "MIT",
+    "size": "small / base / large (up to 126M params)",
+    "links": [
+      {
+        "label": "Hugging Face (large)",
+        "url": "https://huggingface.co/castorini/afriberta_large",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/castorini/afriberta",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (MRL 2021)",
+        "url": "https://aclanthology.org/2021.mrl-1.11/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/castorini/afriberta_large",
+    "github_repo": "castorini/afriberta",
+    "metrics": {
+      "downloads": 2115,
+      "likes": 12,
+      "stars": 84
+    }
+  },
+  {
+    "id": "afriberta-corpus",
+    "name": "AfriBERTa Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Pretraining corpus (news and Common Crawl text) for 11 African languages used to train AfriBERTa, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "domains": [
+      "News"
+    ],
+    "organization": "University of Waterloo (castorini)",
+    "year": 2021,
+    "license": "Apache-2.0",
+    "size": "~1 GB (11 languages)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/castorini/afriberta-corpus",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2021.mrl-1.11/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/castorini/afriberta-corpus",
+    "metrics": {
+      "downloads": 418,
+      "likes": 18
+    }
+  },
+  {
+    "id": "wura",
+    "name": "WURA",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Audited document-level pretraining corpus for 16 African languages plus 4 high-resource languages spoken in Africa, including Amharic, Afaan Oromo, Somali and Tigrinya.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "organization": "University of Waterloo (castorini)",
+    "year": 2023,
+    "date": "2023-11-27",
+    "license": "Apache-2.0",
+    "size": "20 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/castorini/wura",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (EMNLP 2023)",
+        "url": "https://aclanthology.org/2023.emnlp-main.11/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/castorini/wura",
+    "metrics": {
+      "downloads": 836,
+      "likes": 16
+    }
+  },
+  {
+    "id": "afriteva-v2",
+    "name": "AfriTeVa V2",
+    "type": "model",
+    "featured": false,
+    "summary": "T5-style encoder-decoder models pretrained on the WURA corpus for African-language generation tasks (summarization, MT, etc.).",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Text Generation",
+      "Summarization",
+      "Machine Translation"
+    ],
+    "organization": "University of Waterloo (castorini)",
+    "year": 2023,
+    "date": "2023-12-07",
+    "license": "Apache-2.0",
+    "size": "base / large",
+    "links": [
+      {
+        "label": "Hugging Face (large)",
+        "url": "https://huggingface.co/castorini/afriteva_v2_large",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/castorini/afriteva",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (EMNLP 2023)",
+        "url": "https://aclanthology.org/2023.emnlp-main.11/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/castorini/afriteva_v2_large",
+    "github_repo": "castorini/afriteva",
+    "metrics": {
+      "downloads": 97,
+      "stars": 6
+    }
+  },
+  {
+    "id": "serengeti",
+    "name": "SERENGETI",
+    "type": "model",
+    "featured": false,
+    "summary": "Massively multilingual encoder models covering 517 African languages and varieties, including Ethiopian languages.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask",
+      "Language Modeling"
+    ],
+    "organization": "UBC NLP",
+    "year": 2023,
+    "date": "2023-01-07",
+    "size": "517 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/UBC-NLP/serengeti",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/UBC-NLP/serengeti",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2212.10785",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/UBC-NLP/serengeti",
+    "github_repo": "UBC-NLP/serengeti",
+    "metrics": {
+      "downloads": 588,
+      "likes": 6,
+      "stars": 18
+    }
+  },
+  {
+    "id": "cheetah",
+    "name": "Cheetah",
+    "type": "model",
+    "featured": false,
+    "summary": "T5-based natural language generation model for 517 African languages and varieties.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Text Generation",
+      "Machine Translation",
+      "Summarization"
+    ],
+    "organization": "UBC NLP",
+    "year": 2024,
+    "date": "2024-01-02",
+    "size": "517 languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/UBC-NLP/cheetah-base",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/UBC-NLP/cheetah",
+        "kind": "github"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2401.01053",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/UBC-NLP/cheetah-base",
+    "github_repo": "UBC-NLP/cheetah",
+    "metrics": {
+      "downloads": 109,
+      "likes": 8,
+      "stars": 4
+    }
+  },
+  {
+    "id": "toucan",
+    "name": "Toucan",
+    "type": "model",
+    "featured": false,
+    "summary": "Many-to-many machine translation models for African languages from UBC NLP, built on the Cheetah family.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "UBC NLP",
+    "year": 2024,
+    "date": "2024-08-11",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/UBC-NLP/toucan-base",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/UBC-NLP/toucan-base",
+    "metrics": {
+      "downloads": 137,
+      "likes": 5
+    }
+  },
+  {
+    "id": "madlad-400",
+    "name": "MADLAD-400 (corpus and MT models)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Audited document-level Common Crawl corpus for 419 languages, with MADLAD-400 MT models covering 400+ languages including Ethiopian languages.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Machine Translation"
+    ],
+    "organization": "Google",
+    "year": 2023,
+    "date": "2023-09-01",
+    "license": "ODC-BY (data) / Apache-2.0 (models)",
+    "size": "419 languages",
+    "links": [
+      {
+        "label": "Hugging Face (corpus)",
+        "url": "https://huggingface.co/datasets/allenai/MADLAD-400",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (3B MT model)",
+        "url": "https://huggingface.co/google/madlad400-3b-mt",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2309.04662",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/allenai/MADLAD-400",
+    "metrics": {
+      "downloads": 557437,
+      "likes": 173
+    }
+  },
+  {
+    "id": "glot500",
+    "name": "Glot500 (corpus and model)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Multilingual corpus and XLM-R-based Glot500-m model covering 500+ languages, including Amharic, Afaan Oromo, Somali, Tigrinya and Wolaytta.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya",
+      "Wolaytta"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Fill-Mask"
+    ],
+    "organization": "LMU Munich (CIS)",
+    "year": 2023,
+    "date": "2023-11-01",
+    "license": "Other (per-source) / Apache-2.0 (model)",
+    "size": "500+ languages",
+    "links": [
+      {
+        "label": "Hugging Face (corpus)",
+        "url": "https://huggingface.co/datasets/cis-lmu/Glot500",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Hugging Face (model)",
+        "url": "https://huggingface.co/cis-lmu/glot500-base",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (ACL 2023)",
+        "url": "https://aclanthology.org/2023.acl-long.61/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/cis-lmu/Glot500",
+    "metrics": {
+      "downloads": 5133,
+      "likes": 43
+    }
+  },
+  {
+    "id": "fineweb-2",
+    "name": "FineWeb2",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Hugging Face's large filtered web pretraining corpus for 1,000+ languages, including Amharic and other Ethiopian languages.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "domains": [
+      "General"
+    ],
+    "organization": "Hugging Face",
+    "year": 2024,
+    "date": "2024-12-05",
+    "license": "ODC-BY",
+    "size": "1,000+ languages",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2506.20920",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/HuggingFaceFW/fineweb-2",
+    "metrics": {
+      "downloads": 314640,
+      "likes": 923
+    }
+  },
+  {
+    "id": "ethio-asr-600m",
+    "name": "Ethio-ASR multilingual 600M",
+    "type": "model",
+    "featured": false,
+    "summary": "The larger Ethio-ASR model: one w2v-BERT 2.0 speech recogniser for Amharic, Tigrinya, Afaan Oromo, Sidama and Wolaytta, trained on the WAXAL speech data. The most downloaded Ethiopian ASR model on Hugging Face.",
+    "description": "Ethio-ASR is a suite of multilingual automatic speech recognition models for five Ethiopian languages: Amharic, Tigrinya, Afaan Oromo, Sidama and Wolaytta. This 600M-parameter model fine-tunes facebook/w2v-bert-2.0 on the WAXAL speech dataset and also performs language identification. Per-language results on the WAXAL test set are reported on the model card. Smaller (300M) and single-language variants are available from the same author.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "Sidama",
+      "Wolaytta"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "authors": [
+      "Ethio-ASR Team"
+    ],
+    "organization": "Ethio-ASR (badrex)",
+    "year": 2026,
+    "date": "2026-03-24",
+    "license": "CC-BY-4.0",
+    "size": "600M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/badrex/Ethio-ASR-multilingual-600M",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/badrex/Ethio-ASR-multilingual-600M",
+    "metrics": {
+      "downloads": 85462,
+      "likes": 4
+    }
+  },
+  {
+    "id": "hohe-asr-amharic",
+    "name": "Hohe ASR (Amharic)",
+    "type": "model",
+    "featured": false,
+    "summary": "Fast Amharic speech-to-text model from Snapwre, trained on 880 hours of read, dialectal, broadcast, phone and conversational speech. Reports 16.1% WER / 5.4% CER on its held-out test set.",
+    "description": "Hohe (ሆሄ) ASR turns Amharic speech into Ge'ez-script text in a single non-autoregressive pass, which makes it about five times faster than a Whisper model of similar accuracy and avoids hallucinated text on silence. It was trained on 880 hours of Amharic covering read speech, five regional dialects, broadcast and interview recordings, 8 kHz phone calls and internet conversation, and is fine-tuned from Ethio-ASR multilingual 600M.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Snapwre Technologies",
+    "year": 2026,
+    "date": "2026-09-20",
+    "license": "CC-BY-4.0",
+    "size": "600M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/snapwre/hohe-asr-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/snapwre/hohe-asr-amharic",
+    "metrics": {
+      "downloads": 7363,
+      "likes": 7
+    }
+  },
+  {
+    "id": "addis-scribe-streaming",
+    "name": "Addis Scribe Streaming (Amharic)",
+    "type": "model",
+    "featured": false,
+    "summary": "Real-time streaming Amharic speech recognition from Addis AI, built on NVIDIA Nemotron 3.5 ASR Streaming (0.6B) and trained on 5,000+ hours of checked Amharic speech.",
+    "description": "Addis Scribe Streaming produces Amharic text while people are still speaking, in 0.32-second steps, and finalises about 30 ms after they stop. It is built on NVIDIA Nemotron 3.5 ASR Streaming (0.6B) and trained on more than 5,000 hours of quality-checked Amharic speech. The card reports 28.4% WER / 13.1% CER on natural speech, ahead of Google Chirp 3 streaming on the same test.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Addis AI",
+    "year": 2026,
+    "date": "2026-10-03",
+    "license": "Other",
+    "size": "0.6B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/addisai/addis-scribe-streaming",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/addisai/addis-scribe-streaming",
+    "metrics": {
+      "downloads": 1383,
+      "likes": 11
+    }
+  },
+  {
+    "id": "addis-scribe-oromo-streaming",
+    "name": "Addis Scribe Streaming (Afaan Oromo)",
+    "type": "model",
+    "featured": false,
+    "summary": "Real-time streaming Afaan Oromo speech recognition from Addis AI (Nemotron 3.5 ASR Streaming, 0.6B). Reports 21.1% WER / 6.8% CER on held-out WAXAL Oromo clips.",
+    "description": "The Afaan Oromo version of Addis Scribe Streaming: text appears while people speak and is final about 40 ms after they stop. Evaluated on 150 WAXAL Afaan Oromo test clips (23 speakers, 45 minutes, human transcripts) that were not used in training. The same model powers language=om in the Addis AI API.",
+    "languages": [
+      "Afaan Oromo"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Addis AI",
+    "year": 2026,
+    "date": "2026-10-27",
+    "license": "Other",
+    "size": "0.6B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/addisai/addis-scribe-oromo-streaming",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/addisai/addis-scribe-oromo-streaming",
+    "metrics": {
+      "downloads": 209,
+      "likes": 2
+    }
+  },
+  {
+    "id": "saarai-amharic-asr-v3",
+    "name": "SaarAI Amharic-ASR v3",
+    "type": "model",
+    "featured": false,
+    "summary": "Amharic speech recognition for real-world and telephone speech: a 600M w2v-BERT 2.0 CTC model trained on ~1,331 hours plus a 4-gram KenLM language model. 24.4% average WER across 9 test sets.",
+    "description": "Amharic-ASR-v3 is SaarAI's third Amharic speech recognition model. The acoustic model (600M-parameter w2v-bert-2.0 CTC) was fine-tuned on about 243k Amharic utterances (1,331 hours) with telecom-channel augmentation, and decoding uses a word 4-gram KenLM model trained on ~200M words of Amharic text. On the SaarAI Amharic ASR leaderboard (9 test sets) it reaches 24.42% average WER with the language model.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "SaarAI",
+    "year": 2026,
+    "date": "2026-11-23",
+    "license": "CC-BY-4.0",
+    "size": "600M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/SaarAI/Amharic-ASR-v3",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/SaarAI/Amharic-ASR-v3",
+    "metrics": {
+      "downloads": 160,
+      "likes": 1
+    }
+  },
+  {
+    "id": "buzzasr-amharic",
+    "name": "BuzzASR Amharic (Whisper large-v3)",
+    "type": "model",
+    "featured": false,
+    "summary": "Monolingual Amharic ASR model fully fine-tuned from Whisper large-v3 with a native Amharic tokenizer; part of the 102-language BuzzASR suite (Findings of EMNLP 2026).",
+    "description": "BuzzASR Amharic replaces Whisper's tokenizer with a native per-language tokenizer and fully fine-tunes openai/whisper-large-v3 on FLEURS and Common Voice 25. The card reports 9.07% CER / 26.13% WER on the combined test set, about a 21x CER reduction over zero-shot Whisper.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "BuzzASR",
+    "year": 2026,
+    "date": "2026-09-08",
+    "license": "MIT",
+    "size": "1.55B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/BuzzASR/amharic",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (arXiv)",
+        "url": "https://arxiv.org/abs/2609.09554",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "models/BuzzASR/amharic",
+    "metrics": {
+      "downloads": 157
+    }
+  },
+  {
+    "id": "speechbrain-dvoice-amharic",
+    "name": "SpeechBrain wav2vec2 Amharic (DVoice)",
+    "type": "model",
+    "featured": false,
+    "summary": "End-to-end Amharic ASR recipe from SpeechBrain: wav2vec 2.0 (XLSR-53) with CTC, trained on the ALFFA Amharic data released through DVoice. ~25% WER on test.",
+    "description": "A SpeechBrain pipeline combining a unigram tokenizer with a wav2vec 2.0 (XLSR-53) acoustic model and CTC decoding, trained on the ALFFA Amharic dataset as packaged by the DVoice project. Reported scores: test CER 6.57, test WER 24.92 without a language model. Useful as a reproducible baseline.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "SpeechBrain",
+    "year": 2022,
+    "date": "2022-06-09",
+    "license": "Apache-2.0",
+    "size": "300M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/speechbrain/asr-wav2vec2-dvoice-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/speechbrain/asr-wav2vec2-dvoice-amharic",
+    "metrics": {
+      "downloads": 17,
+      "likes": 10
+    }
+  },
+  {
+    "id": "whisper-somali-stt",
+    "name": "Whisper small Somali STT",
+    "type": "model",
+    "featured": false,
+    "summary": "Whisper-small fine-tuned for Somali speech-to-text on about 8 hours of speech (WER 0.23). One of the most-used Somali ASR models on Hugging Face.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "hamaada",
+    "year": 2025,
+    "date": "2025-09-02",
+    "license": "Apache-2.0",
+    "size": "244M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/hamaada/whisper-finetuned-somali-stt",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/hamaada/whisper-finetuned-somali-stt",
+    "metrics": {
+      "downloads": 2284,
+      "likes": 2
+    }
+  },
+  {
+    "id": "xls-r-1b-somali",
+    "name": "XLS-R 1B Somali ASR",
+    "type": "model",
+    "featured": false,
+    "summary": "Somali speech-to-text fine-tuned from wav2vec2 XLS-R 1B. Reports 6.83% WER / 1.42% CER on a verified held-out set, with a comparison against other public Somali ASR models.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "IbrahimDayax",
+    "year": 2026,
+    "date": "2026-04-19",
+    "license": "CC-BY-NC-4.0",
+    "size": "1B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/IbrahimDayax/xls-r-1b-somali-stt-asr",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/IbrahimDayax/xls-r-1b-somali-stt-asr",
+    "metrics": {
+      "downloads": 71,
+      "likes": 4
+    }
+  },
+  {
+    "id": "llama-3-2-1b-amharic-instruct",
+    "name": "Llama 3.2 1B Amharic Instruct",
+    "type": "model",
+    "featured": false,
+    "summary": "Instruction-tuned version of rasyosef's Llama 3.2 1B Amharic, a small Amharic chat model that runs on modest hardware.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Text Generation",
+      "Instruction Tuning"
+    ],
+    "authors": [
+      "Yosef Worku Alemneh"
+    ],
+    "organization": "rasyosef",
+    "year": 2024,
+    "date": "2024-11-04",
+    "license": "Llama 3.2",
+    "size": "1B params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/rasyosef/Llama-3.2-1B-Amharic-Instruct",
+    "metrics": {
+      "downloads": 614
+    }
+  },
+  {
+    "id": "bert-medium-amharic",
+    "name": "bert-medium-amharic",
+    "type": "model",
+    "featured": false,
+    "summary": "Compact BERT (40.5M params) pretrained from scratch on 290M Amharic tokens with its own 28k tokenizer; matches xlm-roberta-base on Amharic at 7x smaller size.",
+    "description": "bert-medium-amharic has the bert-medium architecture and was pretrained from scratch on the Amharic subsets of OSCAR and mC4 plus the amharic-sentences-corpus, 290 million tokens in total, with a 28k-vocabulary tokenizer trained on the same text. It reaches perplexity 13.74 and is a good base for fine-tuning Amharic classifiers on limited compute.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask"
+    ],
+    "authors": [
+      "Yosef Worku Alemneh"
+    ],
+    "organization": "rasyosef",
+    "year": 2024,
+    "date": "2024-06-16",
+    "size": "40.5M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/rasyosef/bert-medium-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/rasyosef/bert-medium-amharic",
+    "metrics": {
+      "downloads": 431,
+      "likes": 1
+    }
+  },
+  {
+    "id": "xlmr-base-finetuned-amharic",
+    "name": "XLM-R base fine-tuned on Amharic",
+    "type": "model",
+    "featured": false,
+    "summary": "XLM-RoBERTa base adapted to Amharic by continued pretraining on Amharic text (Davlan / Masakhane); improves over XLM-R on Amharic NER.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask"
+    ],
+    "authors": [
+      "David Adelani"
+    ],
+    "organization": "Davlan",
+    "year": 2021,
+    "size": "278M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Davlan/xlm-roberta-base-finetuned-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/Davlan/xlm-roberta-base-finetuned-amharic",
+    "metrics": {
+      "downloads": 238,
+      "likes": 1
+    }
+  },
+  {
+    "id": "vexmlm",
+    "name": "VEXMLM",
+    "type": "model",
+    "featured": false,
+    "summary": "XLM-RoBERTa base extended with 30,000 Ge'ez-script subword tokens and further pretrained on Amharic and Tigrinya, so Ethiopic text is tokenised far more efficiently.",
+    "languages": [
+      "Amharic",
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Fill-Mask"
+    ],
+    "authors": [
+      "Hailay Kidu"
+    ],
+    "organization": "Hailay",
+    "year": 2026,
+    "date": "2026-08-17",
+    "license": "Apache-2.0",
+    "size": "301M params",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Hailay/VEXMLM",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hailaykidu/VEXMLM",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "models/Hailay/VEXMLM",
+    "github_repo": "hailaykidu/VEXMLM",
+    "metrics": {
+      "downloads": 162
+    }
+  },
+  {
+    "id": "opus-mt-en-ti",
+    "name": "OPUS-MT English→Tigrinya",
+    "type": "model",
+    "featured": false,
+    "summary": "Marian transformer for English to Tigrinya translation trained on OPUS data by Helsinki-NLP (BLEU 25.3 on JW300).",
+    "languages": [
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "Helsinki-NLP",
+    "year": 2020,
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-ti",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/Helsinki-NLP/opus-mt-en-ti",
+    "metrics": {
+      "downloads": 303
+    }
+  },
+  {
+    "id": "opus-mt-en-om",
+    "name": "OPUS-MT English→Afaan Oromo",
+    "type": "model",
+    "featured": false,
+    "summary": "Marian transformer for English to Afaan Oromo translation trained on OPUS data by Helsinki-NLP (BLEU 21.8 on JW300).",
+    "languages": [
+      "Afaan Oromo",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "Helsinki-NLP",
+    "year": 2020,
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-om",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/Helsinki-NLP/opus-mt-en-om",
+    "metrics": {
+      "downloads": 157
+    }
+  },
+  {
+    "id": "amharic-hate-speech-mbert",
+    "name": "Amharic hate speech detection (mBERT)",
+    "type": "model",
+    "featured": false,
+    "summary": "Amharic-adapted mBERT fine-tuned to detect hate speech on a 30,000-post Mendeley dataset (F1 0.917).",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Hate Speech Detection",
+      "Text Classification"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "organization": "amengemeda",
+    "year": 2022,
+    "date": "2022-12-03",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/amengemeda/amharic-hate-speech-detection-mBERT",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "models/amengemeda/amharic-hate-speech-detection-mBERT",
+    "metrics": {
+      "downloads": 29,
+      "likes": 3
+    }
+  },
+  {
+    "id": "ethiobench-asr",
+    "name": "EthioBench-ASR",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "36.2 hours of human-verified Amharic and Tigrinya speech in six recording conditions, from read prompts to multi-speaker panels, for evaluating speech recognition, with code-switching marked.",
+    "description": "EthioBench-ASR is the speech recognition benchmark of the EthioBench family. It covers six recording conditions and marks language spans where speakers code-switch (including Amharic inside Tigrinya) in five of the sets. Access is gated on Hugging Face; an evaluation toolkit is on GitHub.",
+    "languages": [
+      "Amharic",
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Evaluation"
+    ],
+    "organization": "Phonetico AI",
+    "year": 2026,
+    "date": "2026-09-23",
+    "license": "CC-BY-SA-4.0",
+    "size": "36.2 hours",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/phoneticoai/ethiobench-asr",
+        "kind": "huggingface"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/phonetico/ethiobench",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "datasets/phoneticoai/ethiobench-asr",
+    "github_repo": "phonetico/ethiobench",
+    "metrics": {
+      "downloads": 4998,
+      "likes": 1,
+      "stars": 1
+    }
+  },
+  {
+    "id": "dataset-et-amharic-speech",
+    "name": "Dataset.ET Amharic Speech",
+    "type": "dataset",
+    "featured": true,
+    "summary": "51.5 hours of crowdsourced, peer-validated Amharic read speech: 16,866 clips from 493 speakers in Ethiopia, collected via a Telegram bot.",
+    "description": "Read speech in Amharic, crowdsourced from volunteer contributors in Ethiopia through a Telegram bot, peer-validated by other contributors (who vote on whether each recording matches its prompt) and screened acoustically before release. Version 0.2.0 holds 51.5 hours, 16,866 clips, 493 speakers and 15,443 distinct prompts.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Snapwre Technologies (Dataset.ET)",
+    "year": 2026,
+    "date": "2026-08-25",
+    "license": "CC-BY-4.0",
+    "size": "51.5 hours, 16,866 clips",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/snapwre/amharic-speech",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Website",
+        "url": "https://dataset.et",
+        "kind": "website"
+      }
+    ],
+    "hf_id": "datasets/snapwre/amharic-speech",
+    "metrics": {
+      "downloads": 801,
+      "likes": 25
+    }
+  },
+  {
+    "id": "dataset-et-oromo-speech",
+    "name": "Dataset.ET Afaan Oromoo Speech",
+    "type": "dataset",
+    "featured": false,
+    "summary": "9.8 hours of crowdsourced, peer-validated Afaan Oromo read speech: 3,594 clips from 74 speakers.",
+    "languages": [
+      "Afaan Oromo"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Snapwre Technologies (Dataset.ET)",
+    "year": 2026,
+    "date": "2026-08-29",
+    "license": "CC-BY-4.0",
+    "size": "9.8 hours, 3,594 clips",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/snapwre/afaan-oromoo-speech",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Website",
+        "url": "https://dataset.et",
+        "kind": "website"
+      }
+    ],
+    "hf_id": "datasets/snapwre/afaan-oromoo-speech",
+    "metrics": {
+      "downloads": 405,
+      "likes": 9
+    }
+  },
+  {
+    "id": "dataset-et-amharic-asr-benchmark",
+    "name": "Dataset.ET Amharic ASR Benchmark",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Open leaderboard of 16 Amharic speech recognition models on 1,548 test clips (4.7 hours), with every hypothesis published and results split by possible training-data overlap.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Evaluation"
+    ],
+    "organization": "Snapwre Technologies (Dataset.ET)",
+    "year": 2026,
+    "date": "2026-09-05",
+    "license": "CC-BY-4.0",
+    "size": "1,548 clips, 4.7 hours",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/snapwre/amharic-asr-benchmark",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/snapwre/amharic-asr-benchmark",
+    "metrics": {
+      "downloads": 224
+    }
+  },
+  {
+    "id": "bdu-amharic-asr",
+    "name": "BDU Amharic ASR dataset",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Paired Amharic speech and transcriptions from Yohannes A. Ejigu's Bahir Dar University speech corpus, repackaged for Hugging Face.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "authors": [
+      "Yohannes A. Ejigu"
+    ],
+    "organization": "Bahir Dar University",
+    "year": 2025,
+    "license": "CC-BY-4.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/chappM/amharic-bdu-asr",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (arXiv)",
+        "url": "https://arxiv.org/abs/2503.18485",
+        "kind": "paper"
+      },
+      {
+        "label": "Figshare (original)",
+        "url": "https://figshare.com/articles/dataset/Yohannes_A_Ejigu_Amharic_ASR_Dataset_zip/24959727",
+        "kind": "other"
+      }
+    ],
+    "hf_id": "datasets/chappM/amharic-bdu-asr",
+    "metrics": {
+      "downloads": 830,
+      "likes": 3
+    }
+  },
+  {
+    "id": "lab-et-synthetic-amharic-speech",
+    "name": "lab.et synthetic Amharic call-centre speech",
+    "type": "dataset",
+    "featured": false,
+    "summary": "408.5 hours (146k clips) of synthetic Amharic speech generated with the OmniVoice TTS, simulating call-centre conversations in banking, transport and telecom with 62 voices.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Text-to-Speech"
+    ],
+    "organization": "lab.et",
+    "year": 2026,
+    "date": "2026-10-04",
+    "license": "CC-BY-4.0",
+    "size": "408.5 hours (synthetic)",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Lab-et/amharic-corpus",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Lab-et/amharic-corpus",
+    "metrics": {
+      "downloads": 441,
+      "likes": 2
+    }
+  },
+  {
+    "id": "ddd-somali-asr-68h",
+    "name": "Somali ASR Subset 68H",
+    "type": "dataset",
+    "featured": false,
+    "summary": "68 hours of transcribed Somali speech for automatic speech recognition from Digital Divide Data (gated: request access on Hugging Face).",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Digital Divide Data",
+    "year": 2026,
+    "date": "2026-03-10",
+    "license": "CC-BY-4.0",
+    "size": "68 hours",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Digital-Divide-Data/Somali-ASR-Subset-68H",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Digital-Divide-Data/Somali-ASR-Subset-68H",
+    "metrics": {
+      "downloads": 3200,
+      "likes": 4
+    }
+  },
+  {
+    "id": "ddd-somali-asr-155h",
+    "name": "Somali domain-specific ASR (155H)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "About 155 hours of domain-specific Somali speech for ASR from Digital Divide Data (gated: request access on Hugging Face).",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "organization": "Digital Divide Data",
+    "year": 2026,
+    "date": "2026-10-30",
+    "size": "~155 hours",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Digital-Divide-Data/DDD-Kenya-Somali-Domain-Specific",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Digital-Divide-Data/DDD-Kenya-Somali-Domain-Specific",
+    "metrics": {
+      "downloads": 292
+    }
+  },
+  {
+    "id": "somali-speech-afrivoice",
+    "name": "Somali speech data (AfriVoice, filtered)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "~103 hours of Somali speech (22,627 clips) from the AfriVoice release, filtered to genuinely transcribed audio for ASR and TTS work.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition",
+      "Text-to-Speech"
+    ],
+    "organization": "AfroNet",
+    "year": 2026,
+    "date": "2026-08-22",
+    "license": "CC-BY-4.0",
+    "size": "103 hours, 22,627 clips",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Professor/somali-speech-data",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Professor/somali-speech-data",
+    "metrics": {
+      "downloads": 159
+    }
+  },
+  {
+    "id": "oromo-number-tts",
+    "name": "Afaan Oromo Number TTS",
+    "type": "dataset",
+    "featured": false,
+    "summary": "19.9 hours of single-speaker Afaan Oromo recordings of every number from 0 to 15,000, for teaching TTS systems number pronunciation.",
+    "languages": [
+      "Afaan Oromo"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Text-to-Speech"
+    ],
+    "organization": "eyob7",
+    "year": 2026,
+    "date": "2026-11-28",
+    "license": "CC-BY-4.0",
+    "size": "19.9 hours, 15,001 clips",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/eyob7/Oromo-Number-TTS-Dataset",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/eyob7/Oromo-Number-TTS-Dataset",
+    "metrics": {
+      "downloads": 571,
+      "likes": 2
+    }
+  },
+  {
+    "id": "oromo-music-asr",
+    "name": "Oromo Music Speech Recognition Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Afaan Oromo songs paired with lyric transcriptions and metadata, for singing-voice and music-domain speech recognition.",
+    "languages": [
+      "Afaan Oromo"
+    ],
+    "multilingual": false,
+    "modality": "speech",
+    "tasks": [
+      "Speech Recognition"
+    ],
+    "domains": [
+      "Literature"
+    ],
+    "organization": "eyob7",
+    "year": 2026,
+    "date": "2026-11-29",
+    "license": "Other",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/eyob7/oromo-music-speech-recognition-corpus",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/eyob7/oromo-music-speech-recognition-corpus",
+    "metrics": {
+      "downloads": 279,
+      "likes": 1
+    }
+  },
+  {
+    "id": "somaliweb",
+    "name": "SomaliWeb v1",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Cleaned, deduplicated Somali web corpus of ~303M tokens (819k documents) from HPLT v2, CC100 and Wikipedia, with a matched tokenizer and a language-ID benchmark.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "domains": [
+      "General"
+    ],
+    "organization": "khaledyusuf44",
+    "year": 2026,
+    "date": "2026-04-26",
+    "license": "CC-BY-SA-4.0",
+    "size": "~303M tokens",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/khaledyusuf44/somaliweb-v1",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (arXiv)",
+        "url": "https://arxiv.org/abs/2605.18232",
+        "kind": "paper"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/khaledyusuf44/somali-corpus",
+        "kind": "github"
+      }
+    ],
+    "hf_id": "datasets/khaledyusuf44/somaliweb-v1",
+    "github_repo": "khaledyusuf44/somali-corpus",
+    "metrics": {
+      "downloads": 181,
+      "likes": 4,
+      "stars": 3
+    }
+  },
+  {
+    "id": "qor-af-soomaali",
+    "name": "Qor Af-Soomaali (Unkad Somali Corpus)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Community-written Somali text, validated by two community members and signed off by a linguist, with provenance for register, sector and variety. 3,629 sentences in v0.4.0.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "organization": "Unkad Labs",
+    "year": 2026,
+    "date": "2026-07-30",
+    "license": "CC-BY-SA-4.0",
+    "size": "3,629 sentences",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/unkadlabs/qor-af-soomaali",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/unkadlabs/qor-af-soomaali",
+    "metrics": {
+      "downloads": 958,
+      "likes": 2
+    }
+  },
+  {
+    "id": "ciral",
+    "name": "CIRAL",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Cross-lingual information retrieval test collection with English queries over Hausa, Somali, Swahili and Yoruba passages, with relevance judgements.",
+    "languages": [
+      "Somali",
+      "English"
+    ],
+    "multilingual": true,
+    "modality": "text",
+    "tasks": [
+      "Information Retrieval",
+      "Evaluation"
+    ],
+    "domains": [
+      "News"
+    ],
+    "organization": "University of Waterloo (CIRAL)",
+    "year": 2023,
+    "date": "2023-06-12",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/CIRAL/ciral",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/CIRAL/ciral",
+    "metrics": {
+      "downloads": 546,
+      "likes": 2
+    }
+  },
+  {
+    "id": "alpaca-somali",
+    "name": "Somali Alpaca (TaCo)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Alpaca-52K instructions machine-translated into Somali, released with the TaCo cross-lingual instruction-tuning paper. Research use only.",
+    "languages": [
+      "Somali"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning"
+    ],
+    "organization": "SAIL Lab",
+    "year": 2024,
+    "date": "2024-09-20",
+    "license": "CC-BY-NC",
+    "size": "52K instructions",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/saillab/alpaca-somali-cleaned",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/saillab/alpaca-somali-cleaned",
+    "metrics": {
+      "downloads": 47,
+      "likes": 4
+    }
+  },
+  {
+    "id": "finetome-amharic",
+    "name": "FineTome Amharic",
+    "type": "dataset",
+    "featured": false,
+    "summary": "83,290 instruction-following conversations translated from English into Amharic by Addis AI, one of the largest Amharic instruction-tuning sets.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Instruction Tuning",
+      "Text Generation"
+    ],
+    "organization": "Addis AI",
+    "year": 2025,
+    "date": "2025-09-20",
+    "license": "Apache-2.0",
+    "size": "83,290 conversations",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/addisai/FineTome-single-turn-dedup-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/addisai/FineTome-single-turn-dedup-amharic",
+    "metrics": {
+      "downloads": 92,
+      "likes": 7
+    }
+  },
+  {
+    "id": "addisai-wikipedia-amharic",
+    "name": "Wikipedia Amharic translations (Addis AI)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "English Wikipedia articles machine-translated into Amharic with Addis AI's Aleph model, released as an English-Amharic parallel knowledge corpus.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation",
+      "Language Modeling"
+    ],
+    "domains": [
+      "Wikipedia"
+    ],
+    "organization": "Addis AI",
+    "year": 2025,
+    "date": "2025-12-03",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/addisai/wikipedia-amharic",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/addisai/wikipedia-amharic",
+    "metrics": {
+      "downloads": 87,
+      "likes": 6
+    }
+  },
+  {
+    "id": "massive-amharic-corpus",
+    "name": "Massive Amharic Multi-Domain Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "932k cleaned Ethiopic-script documents (2.75 GB) for Amharic LLM pretraining and instruction tuning, spanning web, exams, encyclopedia, news, instructions and translation.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling",
+      "Instruction Tuning"
+    ],
+    "domains": [
+      "General",
+      "Education",
+      "News"
+    ],
+    "organization": "EthioFX",
+    "year": 2026,
+    "date": "2026-11-22",
+    "license": "ODC-BY",
+    "size": "932,710 documents",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/EthioFX/massive-amharic-corpus",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/EthioFX/massive-amharic-corpus",
+    "metrics": {
+      "downloads": 361
+    }
+  },
+  {
+    "id": "amharic-pretraining-corpus",
+    "name": "Amharic Pretraining Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "~103M-row Amharic text collection from news, books, social media, government documents and the web, for general language-model pretraining.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Language Modeling"
+    ],
+    "domains": [
+      "General",
+      "News",
+      "Government"
+    ],
+    "organization": "yordanoswuletaw",
+    "year": 2025,
+    "date": "2025-02-19",
+    "license": "Apache-2.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/yordanoswuletaw/amharic-pretraining-corpus",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/yordanoswuletaw/amharic-pretraining-corpus",
+    "metrics": {
+      "downloads": 199,
+      "likes": 3
+    }
+  },
+  {
+    "id": "amqa-prompt",
+    "name": "AmQA (prompt format)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "The 2,628 AmQA Amharic Wikipedia question-answer pairs reformatted as prompt/completion examples for fine-tuning generative models.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Question Answering",
+      "Instruction Tuning"
+    ],
+    "domains": [
+      "Wikipedia"
+    ],
+    "organization": "Henok",
+    "year": 2023,
+    "date": "2023-10-23",
+    "license": "MIT",
+    "size": "2,628 QA pairs",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Henok/amharic-qa",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Henok/amharic-qa",
+    "metrics": {
+      "downloads": 190,
+      "likes": 3
+    }
+  },
+  {
+    "id": "ethioemo",
+    "name": "EthioEmo",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Multi-label emotion dataset for Amharic, Afaan Oromo, Somali and Tigrinya, used to evaluate how well LLMs understand emotion (COLING 2025).",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Somali",
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Sentiment Analysis",
+      "Text Classification"
+    ],
+    "domains": [
+      "Social Media"
+    ],
+    "authors": [
+      "Tadesse Destaw Belay",
+      "Israel Abebe Azime",
+      "Abinew Ali Ayele",
+      "Seid Muhie Yimam"
+    ],
+    "year": 2024,
+    "date": "2024-04-24",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Tadesse/EthioEmo",
+        "kind": "huggingface"
+      },
+      {
+        "label": "Paper (COLING 2025)",
+        "url": "https://aclanthology.org/2025.coling-main.237/",
+        "kind": "paper"
+      }
+    ],
+    "hf_id": "datasets/Tadesse/EthioEmo",
+    "metrics": {
+      "downloads": 131,
+      "likes": 3
+    }
+  },
+  {
+    "id": "expanded-amharic-news",
+    "name": "Expanded Amharic News Dataset (2011–2024)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Larger Amharic news classification corpus extending the Amharic News Text Classification dataset with articles up to 2024 (gated: accept terms on Hugging Face).",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Text Classification"
+    ],
+    "domains": [
+      "News"
+    ],
+    "organization": "dagn",
+    "year": 2025,
+    "date": "2025-12-13",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/dagn/expanded-amharic-news-dataset",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/dagn/expanded-amharic-news-dataset",
+    "metrics": {
+      "downloads": 329
+    }
+  },
+  {
+    "id": "geez-handwritten-characters-32",
+    "name": "Ge'ez handwritten characters (32×32)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "13,000+ balanced 32×32 grayscale images of 287 handwritten Ethiopic characters for character-level OCR and lightweight classifiers.",
+    "languages": [
+      "Amharic",
+      "Tigrinya"
+    ],
+    "multilingual": false,
+    "modality": "vision",
+    "tasks": [
+      "Handwriting Recognition",
+      "OCR",
+      "Image Classification"
+    ],
+    "organization": "Yaredoffice",
+    "year": 2026,
+    "date": "2026-01-03",
+    "license": "Apache-2.0",
+    "size": "13,000+ images, 287 classes",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/Yaredoffice/geez-characters",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/Yaredoffice/geez-characters",
+    "metrics": {
+      "downloads": 106,
+      "likes": 3
+    }
+  },
+  {
+    "id": "tigre-parallel-corpus",
+    "name": "Tigre Parallel Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "66,144 Tigre sentence and phrase pairs aligned to Tigrinya, English, Arabic, Swedish and German, gathered from SMOL, Tatoeba and a community file.",
+    "languages": [
+      "Tigre",
+      "Tigrinya",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "BeitTigreAI",
+    "year": 2025,
+    "date": "2025-08-29",
+    "license": "Other",
+    "size": "66,144 pairs",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/BeitTigreAI/tigre-data-parallel-multilingual",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/BeitTigreAI/tigre-data-parallel-multilingual",
+    "metrics": {
+      "downloads": 187,
+      "likes": 2
+    }
+  },
+  {
+    "id": "nuer-dinka-parallel",
+    "name": "English–Nuer–Dinka–Swahili Corpus",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Parallel text aligned across English, Nuer (Thok Naath), Dinka and Swahili for machine translation and cross-lingual research (gated, non-commercial).",
+    "languages": [
+      "Nuer",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "Dayom Technologies",
+    "year": 2026,
+    "date": "2026-07-04",
+    "license": "CC-BY-NC-SA-4.0",
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/datasets/dayomtechnologies/multilingual-english-nuer-dinka-swahili-corpus",
+        "kind": "huggingface"
+      }
+    ],
+    "hf_id": "datasets/dayomtechnologies/multilingual-english-nuer-dinka-swahili-corpus",
+    "metrics": {
+      "downloads": 39,
+      "likes": 7
+    }
+  },
+  {
+    "id": "aau-parallel-corpora",
+    "name": "Parallel Corpora for Ethiopian Languages",
+    "type": "dataset",
+    "featured": true,
+    "summary": "Parallel corpora between seven Ethiopian languages and English from Addis Ababa University's thematic research on language technology.",
+    "description": "Released by the AAU Thematic Research on Language Technology project, this repository contains parallel corpora between seven Ethiopian languages (including Amharic, Tigrinya, Afaan Oromo, Wolaytta and Ge'ez) and English, for machine translation research and teaching. Cite the accompanying papers when using the data.",
+    "languages": [
+      "Amharic",
+      "Tigrinya",
+      "Afaan Oromo",
+      "Wolaytta",
+      "Ge'ez",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "domains": [
+      "Religion",
+      "General"
+    ],
+    "organization": "Addis Ababa University",
+    "year": 2019,
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AAUThematic4LT/Parallel-Corpora-for-Ethiopian-Languages",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "AAUThematic4LT/Parallel-Corpora-for-Ethiopian-Languages",
+    "metrics": {
+      "stars": 16
+    }
+  },
+  {
+    "id": "amharic-english-mt-corpus",
+    "name": "Amharic–English MT Corpus (MarsPanther)",
+    "type": "dataset",
+    "featured": false,
+    "summary": "Amharic-English parallel corpus built by crawling bilingual websites, one of the earliest openly shared resources for Amharic machine translation.",
+    "languages": [
+      "Amharic",
+      "English"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Machine Translation"
+    ],
+    "organization": "MarsPanther",
+    "year": 2018,
+    "license": "MIT",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/MarsPanther/Amharic-English-Machine-Translation-Corpus",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "MarsPanther/Amharic-English-Machine-Translation-Corpus",
+    "metrics": {
+      "stars": 49
+    }
+  },
+  {
+    "id": "amharic-tokenizer-sefineh",
+    "name": "Amharic Tokenizer (syllable-aware BPE)",
+    "type": "tool",
+    "featured": false,
+    "summary": "Fast BPE tokenizer that decomposes Ge'ez fidel into consonant and vowel parts before merging, with a Cython core; pip-installable.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Morphological Analysis"
+    ],
+    "organization": "sefineh-ai",
+    "year": 2025,
+    "license": "MIT",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/sefineh-ai/Amharic-Tokenizer",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "sefineh-ai/Amharic-Tokenizer",
+    "metrics": {
+      "stars": 99
+    }
+  },
+  {
+    "id": "felig-toolkit",
+    "name": "Felig Toolkit",
+    "type": "tool",
+    "featured": false,
+    "summary": "Amharic preprocessing toolkit: stemmer, transliterator, stopword remover, lexical analyser (abbreviation expansion), corpus indexer and term weighting.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Morphological Analysis",
+      "Information Retrieval"
+    ],
+    "organization": "liulalemx",
+    "year": 2022,
+    "license": "MIT",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/liulalemx/felig-toolkit",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "liulalemx/felig-toolkit",
+    "metrics": {
+      "stars": 37
+    }
+  },
+  {
+    "id": "enkokilish-bench",
+    "name": "Enkokilish Bench",
+    "type": "benchmark",
+    "featured": false,
+    "summary": "Benchmark of Amharic riddles (እንቆቅልሽ) that tests whether LLMs can understand and reason in Amharic.",
+    "languages": [
+      "Amharic"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Evaluation",
+      "Question Answering"
+    ],
+    "domains": [
+      "Literature"
+    ],
+    "organization": "ScholarXIV",
+    "year": 2025,
+    "license": "MIT",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ScholarXIV/enkokilish_bench",
+        "kind": "github"
+      }
+    ],
+    "github_repo": "ScholarXIV/enkokilish_bench",
+    "metrics": {
+      "stars": 27
+    }
+  },
+  {
+    "id": "ethiopian-language-survey",
+    "name": "Ethiopian Languages NLP Survey & Resource List",
+    "type": "tool",
+    "featured": false,
+    "summary": "Survey of NLP for Amharic, Afaan Oromo, Tigrinya and Wolaytta, plus a maintained GitHub list of public resources for each task.",
+    "languages": [
+      "Amharic",
+      "Afaan Oromo",
+      "Tigrinya",
+      "Wolaytta"
+    ],
+    "multilingual": false,
+    "modality": "text",
+    "tasks": [
+      "Evaluation"
+    ],
+    "authors": [
+      "Atnafu Lambebo Tonja",
+      "Tadesse Destaw Belay",
+      "Israel Abebe Azime",
+      "Seid Muhie Yimam"
+    ],
+    "organization": "EthioNLP",
+    "year": 2023,
+    "license": "MIT",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/EthioNLP/Ethiopian-Language-Survey",
+        "kind": "github"
+      },
+      {
+        "label": "Paper (arXiv)",
+        "url": "https://arxiv.org/abs/2303.14406",
+        "kind": "paper"
+      }
+    ],
+    "github_repo": "EthioNLP/Ethiopian-Language-Survey",
+    "metrics": {
+      "stars": 17
+    }
+  }
+]
